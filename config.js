@@ -33,7 +33,7 @@ window.GATSBY = {
 
     /* telefono (tasto Chiama) */
     [].forEach.call(document.querySelectorAll('[data-tel]'), function (a) {
-      if (G.telefono) a.href = 'tel:' + G.telefono;
+      if (G.telefono) a.href = 'tel:' + String(G.telefono).replace(/\s+/g, '');
       else a.style.display = 'none';
     });
 
