@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Gatsby Hideaway · Speakeasy Lounge · Verona</title>
+<link rel="icon" href="img/loghi/emblema.png">
+<meta name="description" content="The Gatsby Hideaway: speakeasy lounge anni Venti a Verona. Cocktail d'autore, cucina, piano bar e spettacoli jazz dal vivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=1">
+<meta property="og:image" content="img/loghi/emblema.png">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="The Gatsby Hideaway - home">
+    <img src="img/loghi/emblema.png" alt="The Gatsby Hideaway" width="50" height="50">
+    <span class="logo-nome">The Gatsby <em>Hideaway</em><small>Speakeasy Lounge · Verona</small></span>
+  </a>
+  <div class="hdr-actions">
+    <span class="lang-switch" aria-label="Lingua"></span>
+    <a class="hdr-cta" href="menu.html" data-i18n="nav.carta">La Carta</a>
+    <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <a href="index.html" class="on" data-i18n="nav.home">Home</a>
+    <a href="menu.html" data-i18n="nav.carta">La Carta <small>cocktail, cucina, vini</small></a>
+    <a href="spettacoli.html" data-i18n="nav.spettacoli">Spettacoli <small>il mese in sala</small></a>
+    <a href="index.html#orari" data-i18n="nav.orari">Orari <small>inverno &amp; estate</small></a>
+    <a href="index.html#diretta" data-i18n="nav.diretta">Diretta <small>live dalla sala</small></a>
+    <a href="index.html#ospiti" data-i18n="nav.ospiti">Gli Ospiti <small>le serate in foto</small></a>
+    <a href="come-trovarci.html" data-i18n="nav.trovarci">Come trovarci <small>ZTL &amp; parcheggi</small></a>
+    <a href="suona-con-noi.html" data-i18n="nav.suona">Suona con noi <small>casting</small></a>
+    <a href="sconto.html">Sconto Social <small>10%</small></a>
+    <a href="index.html#contatti" data-i18n="nav.contatti">Contatti</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-txt">
+    <p class="over">Vicolo Gatto · Verona</p>
+    <h1 data-i18n="hero.h1">Non è solo jazz: è il passato che suona moderno.</h1>
+    <p class="sub" data-i18n="hero.sub">Un viaggio nel tempo tra Finestre nel Tempo incastonate nelle pareti, ritmi Electro-Swing di giorno e Swing contemporaneo, Gypsy Jazz e Piano Bar dal vivo di sera. Due sale, un'unica anima anni Venti.</p>
+    <div class="hero-acts">
+      <a class="btn solid" href="menu.html" data-i18n="btn.carta">Scopri la carta</a>
+      <a class="btn line" href="spettacoli.html" data-i18n="btn.spettacoli">Gli spettacoli del mese</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="img/loghi/poster.jpg" alt="The Gatsby Hideaway" onerror="this.remove()"></div>
+</section>
+
+<!-- ===== LE TRE ANIME ===== -->
+<section id="anime" class="wrap">
+  <p class="over" style="text-align:center">Le tre anime del viaggio</p>
+  <h2 class="title" data-i18n="anime.titolo">Il passato, in tre momenti</h2>
+  <div class="rule"></div>
+  <div class="anime-grid">
+    <article class="anima">
+      <div class="anima-ico">🖼️</div>
+      <h3 data-i18n="anime.finestre.t">Le Finestre nel Tempo</h3>
+      <p data-i18n="anime.finestre.p">Gli schermi diventano veri quadri d'epoca incastonati nelle cornici Art Déco: portali visivi che trasmettono scene anni '20, video musicali rétro-moderni e riprese dal vivo tra un piano e l'altro.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🎧</div>
+      <h3 data-i18n="anime.pomeriggio.t">Pomeriggio · Electro-Swing</h3>
+      <p data-i18n="anime.pomeriggio.p">16:00–19:00, Piano Superiore. Ritmo, energia e stile per turisti e giovani dal gusto ricercato: l'Electro-Swing porta il battito moderno dei club dentro gli ottoni e lo swing degli anni Venti.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🎷</div>
+      <h3 data-i18n="anime.sera.t">Sera · Modern Swing &amp; Gypsy Jazz</h3>
+      <p data-i18n="anime.sera.p">Dopo le 21:00, Piano Superiore. Mashup moderni in chiave swing, chitarre manouche stile Hot Club e musica viva da ascoltare e vivere fino a notte.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🥂</div>
+      <h3 data-i18n="anime.vip.t">Weekend · Il Rifugio Segreto</h3>
+      <p data-i18n="anime.vip.p">Dalle 20:30, Sala VIP. Un salotto esclusivo in pietra viva con dress code, video d'epoca selezionati, pianoforte a coda e jazz acustico per chi cerca riservatezza e cena d'autore.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===== MENU (visibile in prima pagina) ===== -->
+<section id="menu" class="wrap" style="padding-top:20px">
+  <p class="over">La carta</p>
+  <h2 class="title">Cocktail &amp; Cucina</h2>
+  <div class="rule"></div>
+  <p class="lead">I Signature della casa, i Classici del Proibizionismo e la cucina del Gatsby: il menu completo è nella pagina <a href="menu.html">La Carta</a>. Qui i preferiti.</p>
+  <div id="menu-preview"></div>
+  <p style="text-align:center;margin-top:28px"><a class="btn line" href="menu.html">Vedi tutta la carta →</a></p>
+</section>
+
+<!-- ===== ORARI ===== -->
+<section id="orari" style="background:#0b0e0d;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)">
+  <div class="wrap">
+    <p class="over" style="text-align:center">Orari della casa</p>
+    <h2 class="title">Quando ci trovi</h2>
+    <div class="rule"></div>
+    <div class="orari-grid">
+      <div class="orario"><b>Lunedì</b><span>Chiuso</span><small>Eventi privati su prenotazione</small></div>
+      <div class="orario"><b>Martedì</b><span>Chiuso</span><small>In alta stagione · Jazz &amp; Signature Night</small></div>
+      <div class="orario"><b>Mercoledì</b><span>16:00 – 02:00</span><small>Pomeriggio · Aperitivo · Dopocena</small></div>
+      <div class="orario"><b>Giovedì</b><span>16:00 – 02:00</span><small>Pomeriggio · Aperitivo · Dopocena</small></div>
+      <div class="orario"><b>Venerdì</b><span>16:00 – 03:00</span><small>+ Sala VIP &amp; Piano Bar</small></div>
+      <div class="orario"><b>Sabato</b><span>16:00 – 03:00</span><small>+ Sala VIP &amp; Piano Bar</small></div>
+      <div class="orario"><b>Domenica</b><span>16:00 – 24:00</span><small>Aperitivo lungo · Blues Session</small></div>
+    </div>
+    <p class="lead" style="margin-top:26px"><strong style="color:var(--oro-chiaro)">Lunedì e Martedì · a porte chiuse</strong> — il locale si trasforma in uno spazio privato su prenotazione: feste riservate, cene aziendali e serate a tema anni Venti. In alta stagione (aprile–settembre e feste) apertura 7 giorni su 7.</p>
+  </div>
+</section>
+
+<!-- ===== DIREtta YOUTUBE ===== -->
+<section id="diretta" class="wrap">
+  <p class="over" style="text-align:center">Dal vivo</p>
+  <h2 class="title">Diretta dalla sala</h2>
+  <div class="rule"></div>
+  <p class="lead">Le serate del weekend, in streaming sul nostro canale YouTube: jazz, piano bar e blues direttamente dalla Sala VIP.</p>
+  <div class="diretta">
+    <div class="diretta-in" id="diretta-box">
+      <p style="text-align:center;padding:20px">La diretta parte il venerdì, il sabato e la domenica sera.<br><a data-href="youtube" href="#">Iscriviti al canale →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OSPITI ===== -->
+<section id="ospiti" style="background:#0b0e0d;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)">
+  <div class="wrap">
+    <p class="over" style="text-align:center">Le serate</p>
+    <h2 class="title">Gli ospiti del Gatsby</h2>
+    <div class="rule"></div>
+    <p class="lead">Le foto delle nostre serate: musica, cocktail e sorrisi. Qui raccogliamo i momenti migliori — una galleria che si rinnova.</p>
+    <div class="galleria" id="galleria"></div>
+  </div>
+</section>
+
+<!-- ===== SOCIAL ===== -->
+<section id="social" class="wrap">
+  <p class="over" style="text-align:center">Seguici</p>
+  <h2 class="title">Restiamo in contatto</h2>
+  <div class="rule"></div>
+  <div class="social">
+    <a class="tt" href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.6 3.6 4 3.8v3c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.1a3 3 0 1 0 2 2.8V3h3Z"/></svg></a>
+    <a class="ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a class="fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H17V.2C16.6.1 15.6 0 14.6 0 12.3 0 11 1.4 11 4v2H8v3h3v9h3V9Z"/></svg></a>
+    <a class="yt" href="#" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5a3 3 0 0 0-2-2.1C19.2 5 12 5 12 5s-7.2 0-9 .4A3 3 0 0 0 1 7.5 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2 2.1c1.8.4 9 .4 9 .4s7.2 0 9-.4a3 3 0 0 0 2-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.5ZM9.8 15.3V8.7l6 3.3-6 3.3Z"/></svg></a>
+  </div>
+</section>
+
+<!-- ===== CONTATTI / FOOTER ===== -->
+<footer class="foot" id="contatti">
+  <div class="wrap">
+    <div>
+      <h4>The Gatsby Hideaway</h4>
+      <p>Speakeasy Lounge anni Venti<br>Vicolo Gatto, Verona<br>Piano Bar · Bistrot · Sala VIP</p>
+    </div>
+    <div>
+      <h4>Contatti</h4>
+      <p><a data-email href="#">thegatsbyhideaway@gmail.com</a><br>
+      <span data-email-text></span></p>
+      <p><a data-wa href="#" data-wa-testo="Vorrei prenotare al Gatsby Hideaway">Scrivici su WhatsApp</a></p>
+    </div>
+    <div>
+      <h4>Orari</h4>
+      <p>Mar · chiuso (eventi privati)<br>
+      Mer–Gio · 16:00 – 02:00<br>
+      Ven–Sab · 16:00 – 03:00<br>
+      Dom · 16:00 – 24:00</p>
+    </div>
+  </div>
+  <p class="copy">© 2026 The Gatsby Hideaway · Tutti i diritti riservati · <a href="#privacy" style="color:inherit">Privacy</a> · Bevi responsabilmente · Vietata la vendita di alcolici ai minori di 18 anni</p>
+</footer>
+
+<!-- ===== PRIVACY ===== -->
+<section id="privacy" class="wrap" style="padding-top:20px">
+  <h2 class="title">Informativa privacy</h2>
+  <div class="rule"></div>
+  <div class="privacy-txt">
+    <p><b>Chi tratta i dati.</b> The Gatsby Hideaway, Vicolo Gatto, Verona. Per qualsiasi richiesta: <a data-email href="#">thegatsbyhideaway@gmail.com</a>.</p>
+    <p><b>Quali dati raccogliamo.</b> Quelli che ci scrivi nei moduli e nelle prenotazioni: nome, contatti e testo della richiesta.</p>
+    <p><b>Perché li trattiamo.</b> Per rispondere alle richieste, gestire le prenotazioni e le iscrizioni agli eventi.</p>
+    <p><b>Cookie.</b> Questo sito non usa cookie di profilazione.</p>
+    <p><b>I tuoi diritti.</b> Puoi chiedere accesso, rettifica e cancellazione dei dati scrivendo all'indirizzo sopra.</p>
+  </div>
+</section>
+
+<!-- ===== BARRA PULSANTI FISSA (mobile) ===== -->
+<nav class="fabbar" aria-label="Azioni rapide">
+  <a data-tel href="tel:" class="fab"><span>📞</span><small>Chiama</small></a>
+  <a href="menu.html" class="fab"><span>📖</span><small>Menu</small></a>
+  <a data-wa href="#" data-wa-testo="Buongiorno The Gatsby Hideaway, vorrei prenotare un tavolo per [giorno] alle [ora] per [N] persone (Piano Superiore / Sala VIP)." class="fab"><span>📅</span><small>Prenota</small></a>
+  <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
+</nav>
+
+<script src="menu.js?v=2"></script>
+<script src="config.js?v=2"></script>
+<script src="lingua.js?v=2"></script>
+<script>
+(function(){
+  /* galleria ospiti: usa le foto del locale; aggiungi/sostituisci qui */
+  var FOTO = [
+    {src:'img/locale/locale-04.jpg', cap:'La sala'},
+    {src:'img/locale/locale-08.jpg', cap:'Il pianoforte'},
+    {src:'img/locale/locale-12.jpg', cap:'Il bancone'},
+    {src:'img/locale/locale-16.jpg', cap:'I salottini'},
+    {src:'img/locale/locale-20.jpg', cap:'Il palco'},
+    {src:'img/locale/locale-24.jpg', cap:'L\'ingresso'},
+    {src:'img/locale/locale-28.jpg', cap:'La scala'},
+    {src:'img/locale/locale-32.jpg', cap:'La sala del palco'}
+  ];
+  var g = document.getElementById('galleria');
+  if(g){
+    g.innerHTML = FOTO.map(function(f){
+      return '<figure><img src="'+f.src+'" alt="'+f.cap+'" loading="lazy"><figcaption>'+f.cap+'</figcaption></figure>';
+    }).join('');
+  }
+
+  /* menu preview: Signature (con foto) + Spritz + stuzzicheria */
+  var M = window.MENU || {};
+  var prev = document.getElementById('menu-preview');
+  if(prev){
+    function riga(c){
+      var foto = c.img ? '<img class="menu-foto" src="'+c.img+'" alt="'+c.nome+'" loading="lazy">' : '<span class="menu-foto vuota"></span>';
+      return '<div class="menu-riga">'+foto+'<span class="nome">'+c.nome+'</span><span class="prezzo">€ '+c.prezzo+'</span></div>';
+    }
+    var sig = (M.signature||[]).filter(function(c){return c.img;}).slice(0,6);
+    var spritz = (M.spritz||[]).slice(0,4);
+    var html = '<div class="menu-sez"><h2>I Signature di Gatsby</h2>' + sig.map(riga).join('') + '</div>';
+    html += '<div class="menu-sez"><h2>Gli Spritz di Gatsby</h2>' + spritz.map(riga).join('') + '</div>';
+    prev.innerHTML = html;
+  }
+
+  /* burger */
+  var burger = document.querySelector('.burger');
+  var nav = document.getElementById('menu');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+</script>
+</body>
+</html>

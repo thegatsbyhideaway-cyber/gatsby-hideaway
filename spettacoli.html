@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spettacoli · The Gatsby Hideaway</title>
+<link rel="icon" href="img/loghi/emblema.png">
+<meta name="description" content="Gli spettacoli del mese al The Gatsby Hideaway: jazz, piano bar, blues e nuovi talenti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=1">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="The Gatsby Hideaway - home">
+    <img src="img/loghi/emblema.png" alt="The Gatsby Hideaway" width="50" height="50">
+    <span class="logo-nome">The Gatsby <em>Hideaway</em><small>Speakeasy Lounge · Verona</small></span>
+  </a>
+  <div class="hdr-actions">
+    <span class="lang-switch" aria-label="Lingua"></span>
+    <a class="hdr-cta" href="menu.html">La Carta</a>
+    <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <a href="index.html">Home</a>
+    <a href="menu.html">La Carta</a>
+    <a href="spettacoli.html" class="on">Spettacoli <small>il mese in sala</small></a>
+    <a href="index.html#orari">Orari</a>
+    <a href="index.html#diretta">Diretta</a>
+    <a href="index.html#ospiti">Gli Ospiti</a>
+    <a href="come-trovarci.html">Come trovarci</a>
+    <a href="suona-con-noi.html">Suona con noi</a>
+    <a href="sconto.html">Sconto Social</a>
+    <a href="index.html#contatti">Contatti</a>
+  </nav>
+</header>
+
+<section style="padding:54px 22px 20px" class="wrap">
+  <p class="over" style="text-align:center">Il palinsesto</p>
+  <h1 class="title" style="font-size:clamp(32px,5vw,50px)">Spettacoli del mese</h1>
+  <div class="rule"></div>
+  <p class="lead">Non è solo jazz: è il passato che suona moderno. Ogni fine settimana la Sala VIP si accende con cena spettacolo, jazz, piano bar e blues. Al piano superiore, l'Electro-Swing di giorno e i talenti emergenti di sera.</p>
+</section>
+
+<!-- ===== LE TRE ANIME ===== -->
+<section class="wrap" style="padding-top:10px">
+  <div class="anime-grid">
+    <article class="anima">
+      <div class="anima-ico">🎧</div>
+      <h3>Pomeriggio · Electro-Swing</h3>
+      <p>16:00–19:00, Piano Superiore. Ritmi electro-swing e vintage grooves per turisti e giovani: il battito moderno dentro gli ottoni anni Venti.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🎷</div>
+      <h3>Sera · Modern Swing &amp; Gypsy Jazz</h3>
+      <p>Dopo le 21:00, Piano Superiore. Mashup moderni in chiave swing, chitarre manouche stile Hot Club e il palco Gatsby New Talent nel weekend.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🥂</div>
+      <h3>Weekend · Il Rifugio Segreto</h3>
+      <p>Dalle 20:30, Sala VIP. 45 posti su prenotazione, dress code, video d'epoca selezionati, pianoforte a coda e jazz/blues dal vivo.</p>
+    </article>
+    <article class="anima">
+      <div class="anima-ico">🖼️</div>
+      <h3>Le Finestre nel Tempo</h3>
+      <p>Gli schermi incastonati come quadri Art Déco proiettano scene anni '20 e video rétro-moderni: portali visivi sul passato.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================
+     QUI SI CAMBIA OGNI MESE.
+     Modifica il blocco <script> qui sotto: mese, tema e serate.
+     Aggiungi o togli voci dentro "serate": ogni voce è
+     {giorno, titolo, orario, info}.
+     ============================================================ -->
+<section class="wrap" style="padding-top:10px">
+  <div class="mese-box">
+    <p class="mese-nome" id="mese-nome">Gennaio</p>
+    <p class="mese-tema" id="mese-tema">Notti d'Inverno &amp; Valpolicella</p>
+    <div class="cal" id="cal"></div>
+  </div>
+
+  <p class="lead" style="margin-top:30px">Cena &amp; Spettacolo su prenotazione · Sala VIP 45 posti · Dress code smart / elegante · La <strong style="color:var(--oro-chiaro)">Fiche Dorata</strong> pescata al bancone apre le porte della sala segreta.</p>
+</section>
+
+<!-- ===== SOCIAL ===== -->
+<section id="social" class="wrap">
+  <h2 class="title">Restiamo in contatto</h2>
+  <div class="rule"></div>
+  <div class="social">
+    <a class="tt" href="#" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.2 1.6 3.6 4 3.8v3c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.1a3 3 0 1 0 2 2.8V3h3Z"/></svg></a>
+    <a class="ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a class="fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H17V.2C16.6.1 15.6 0 14.6 0 12.3 0 11 1.4 11 4v2H8v3h3v9h3V9Z"/></svg></a>
+    <a class="yt" href="#" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5a3 3 0 0 0-2-2.1C19.2 5 12 5 12 5s-7.2 0-9 .4A3 3 0 0 0 1 7.5 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2 2.1c1.8.4 9 .4 9 .4s7.2 0 9-.4a3 3 0 0 0 2-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.5ZM9.8 15.3V8.7l6 3.3-6 3.3Z"/></svg></a>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h4>The Gatsby Hideaway</h4>
+      <p>Speakeasy Lounge anni Venti<br>Vicolo Gatto, Verona</p>
+    </div>
+    <div>
+      <h4>Contatti &amp; prenotazioni</h4>
+      <p><a data-email href="#">thegatsbyhideaway@gmail.com</a><br>
+      <a data-wa href="#" data-wa-testo="Vorrei prenotare per la Cena & Spettacolo">Prenota su WhatsApp</a></p>
+    </div>
+    <div>
+      <h4>Orari</h4>
+      <p>Ven–Sab · 16:00 – 03:00<br>Dom · 16:00 – 24:00</p>
+    </div>
+  </div>
+  <p class="copy">© 2026 The Gatsby Hideaway · Bevi responsabilmente</p>
+</footer>
+
+<!-- ===== BARRA PULSANTI FISSA ===== -->
+<nav class="fabbar" aria-label="Azioni rapide">
+  <a data-tel href="tel:" class="fab"><span>📞</span><small>Chiama</small></a>
+  <a href="menu.html" class="fab"><span>📖</span><small>Menu</small></a>
+  <a data-wa href="#" data-wa-testo="Buongiorno The Gatsby Hideaway, vorrei prenotare un tavolo per [giorno] alle [ora] per [N] persone (Piano Superiore / Sala VIP)." class="fab"><span>📅</span><small>Prenota</small></a>
+  <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
+</nav>
+
+<script src="config.js?v=2"></script>
+<script src="lingua.js?v=2"></script>
+<script>
+/* ============================================================
+   PALINSESTO DEL MESE — MODIFICA QUI SOTTO.
+   - mese: nome del mese
+   - tema: sottotitolo / tema del mese
+   - serate: elenco di {giorno, titolo, orario, info}
+   Per il mese successivo cambia questi dati e salva.
+   ============================================================ */
+var MESE = {
+  mese: 'Gennaio',
+  tema: 'Notti d\'Inverno & Valpolicella',
+  serate: [
+    {giorno:'Venerdì', titolo:'The Roaring Jazz & Swing Night', orario:'21:30 – 02:00', info:'Trio jazz con pianoforte a coda, contrabbasso, sax e voce: gli standard americani anni Venti e Trenta.', img:'img/serate/serata-01.jpg'},
+    {giorno:'Sabato', titolo:'Gatsby Piano Bar & Show', orario:'22:00 – 02:30', info:'Pianoforte a coda e voce dal vivo: i grandi classici italiani e internazionali da cantare e brindare al tavolo.', img:'img/serate/serata-02.jpg'},
+    {giorno:'Domenica', titolo:'Velvet Blues & Soul Session', orario:'20:30 – 23:30', info:'A lume di candela: blues acustico, soul caldo e ballate d\'autore.', img:'img/serate/serata-03.jpg'},
+    {giorno:'Venerdì & Sabato · Piano Superiore', titolo:'Gatsby New Talent', orario:'21:30 – 00:30', info:'Open stage per cantautori e talenti emergenti: ingresso libero, cocktail d\'autore.', img:'img/serate/serata-04.jpg'}
+  ]
+};
+
+(function(){
+  document.getElementById('mese-nome').textContent = MESE.mese;
+  document.getElementById('mese-tema').textContent = MESE.tema;
+  var cal = document.getElementById('cal');
+  cal.innerHTML = MESE.serate.map(function(s){
+    var foto = s.img ? '<img class="cal-foto" src="'+s.img+'" alt="'+s.titolo+'" loading="lazy">' : '';
+    return '<div class="cal-row">'+foto+'<span class="data">'+s.giorno+'</span><span class="info"><b>'+s.titolo+'</b><span>'+s.orario+' · '+s.info+'</span></span></div>';
+  }).join('');
+
+  var burger = document.querySelector('.burger');
+  var nav = document.getElementById('menu');
+  if(burger && nav){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+})();
+</script>
+</body>
+</html>

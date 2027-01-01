@@ -1,0 +1,12 @@
+{
+  "name": "gatsby-hideaway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Gatsby Hideaway - sito speakeasy lounge Verona",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

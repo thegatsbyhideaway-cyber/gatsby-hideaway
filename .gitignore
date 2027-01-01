@@ -1,0 +1,16 @@
+# dipendenze delle funzioni Netlify
+node_modules/
+
+# file temporanei e di sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+
+# backup locali / file di lavoro non da pubblicare
+NOTE-IDENTITA-MUSICA.md
+RACCONTO-COMPLETO.md
+RACCONTO-COMPLETO.docx
+GUIDA-PUBBLICAZIONE.md
+qr-*.png
+annuncio-casting.pdf

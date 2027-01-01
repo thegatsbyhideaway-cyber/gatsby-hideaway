@@ -1,0 +1,22 @@
+# Configurazione Netlify - The Gatsby Hideaway
+# Sito statico + funzioni serverless per l'invio email del codice sconto.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# il codice delle funzioni non deve essere scaricabile come file statico
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404.html"
+  status = 404
+  force = true
