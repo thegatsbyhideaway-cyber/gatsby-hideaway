@@ -111,7 +111,7 @@
   // raggruppa cucina per fascia
   var cucinaByFascia = {};
   (M.cucina||[]).forEach(function(c){ (cucinaByFascia[c.sez] = cucinaByFascia[c.sez]||[]).push(c); });
-  var fasciaOrder = ['Pomeriggio · 16–19','Aperitivo & Taglieri · 19–22:30','Cena & Sala VIP · 20:30–00:30','Dopocena · 23:30–03:00','I Dolci'];
+  var fasciaOrder = ['Pomeriggio · 16–19','Aperitivo & Taglieri · 19–22:30','Cena & Spettacolo · Sala VIP · 20:30','Dopocena · 23:30–03:00','I Dolci'];
 
   // raggruppa bottiglie
   var botBySez = {};
@@ -123,7 +123,7 @@
   html += sez('classici','I Classici 1920', M.classici, 'Le 25 ricette che hanno attraversato il secolo.');
   html += sez('spritz','Gli Spritz di Gatsby', M.spritz, 'Il rito veneziano in chiave anni Venti · 16:00–20:30.');
   html += sez('gintonic','Gin & Tonic Sartoriali', M.gintonic, 'Quattro abbinamenti guidati.');
-  html += sez('stuzzicheria','Stuzzicheria da banco', M.stuzzicheria, 'Piccoli sfizi veloci.');
+  html += sez('stuzzicheria','Sfizi da Banco', M.stuzzicheria, 'Tutto il giorno al banco.');
 
   // bottiglie
   botOrder.forEach(function(s){ if(botBySez[s]) html += sez('b-'+s.replace(/[^a-z]/gi,''), s, botBySez[s]); });
