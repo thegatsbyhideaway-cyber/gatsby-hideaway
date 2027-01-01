@@ -11,12 +11,12 @@
    ============================================================ */
 window.GATSBY = {
   email: 'thegatsbyhideaway@gmail.com',
-  telefono: '',                       /* es. +39 045 1234567 (per il tasto Chiama) */
+  telefono: '+39 352 004 9389',       /* per il tasto Chiama */
   whatsapp: '393520049389',           /* es. 393451234567 (senza +) */
-  instagram: 'https://www.instagram.com/',   /* profilo Instagram */
-  tiktok: 'https://www.tiktok.com/',         /* profilo TikTok */
-  facebook: 'https://www.facebook.com/',     /* pagina Facebook */
-  youtube: 'https://www.youtube.com/',       /* canale YouTube */
+  instagram: 'https://www.instagram.com/thegatsbyhideaway',   /* profilo Instagram */
+  tiktok: 'https://www.tiktok.com/@thegatsbyhideaway',        /* profilo TikTok */
+  facebook: 'https://www.facebook.com/thegatsbyhideaway',     /* pagina Facebook */
+  youtube: 'https://www.youtube.com/@thegatsbyhideaway',      /* canale YouTube */
   diretta: '',                               /* URL live YouTube (evento/diretta) */
   ga4: ''                                    /* Google Analytics 4, es. G-XXXXXXX */
 };
