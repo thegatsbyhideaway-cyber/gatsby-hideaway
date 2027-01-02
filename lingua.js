@@ -100,10 +100,10 @@ window.I18N = {
   'key.pass3.t': { it:'Pass 03 · La Pesca del Contrabbandiere', en:'Pass 03 · The Bootlegger\'s Draw' },
   'key.pass3.d': { it:'Ordina uno dei 19 Signature Cocktail al bancone e pesca un sottobicchiere dallo scrigno segreto per trovare la Parola d\'Ordine n. 3 che apre le porte della Sala VIP.', en:'Order any of our 19 Signature Cocktails at the bar and draw a coaster from the secret chest to uncover Password #3, granting access to our VIP Lounge.' },
   'key.vantaggi.t': { it:'Vantaggi & Sconti', en:'Club Privileges' },
-  'key.fiche.t': { it:'Fiche Club · Sconto 5%', en:'Club Token · 5% off' },
-  'key.fiche.d': { it:'Valida tutto l\'anno dal Martedì al Giovedì su tutte le consumazioni.', en:'Valid all year round from Tuesday to Thursday on all drinks and food.' },
+  'key.fiche.t': { it:'Fiche Club · Sconto 5% · Edizione Limitata', en:'Club Token · 5% off · Limited Edition' },
+  'key.fiche.d': { it:'Solo le prime 300 Fiche: il 5% di sconto è valido tutto l\'anno dal Martedì al Giovedì su tutte le consumazioni.', en:'Only the first 300 tokens: 5% off all year round from Tuesday to Thursday on all drinks and food.' },
   'key.selfie.t': { it:'Selfie Social & Cartolina AI · Sconto 10%', en:'Social Selfie & AI Postcard · 10% off' },
-  'key.selfie.d': { it:'Posta il tuo scatto taggando @thegatsbyhideaway, compila il form e ottieni il 10% di sconto (valido tutto l\'anno, non cumulabile con la Fiche 5%). Dopo 5 visite, ricevi la stampa grande incorniciata della tua cartolina anni \'20.', en:'Snap a photo inside the venue or get your 1920s AI postcard, tag @thegatsbyhideaway on Instagram, and register online to receive 10% off (valid all year round; cannot be combined with the 5% token). After 5 visits, receive a large framed print of your 1920s postcard.' },
+  'key.selfie.d': { it:'Posta il tuo selfie taggando @thegatsbyhideaway e ricevi un codice sconto del 10% valido per la giornata (tutto l\'anno). Ogni nuova visita richiede un nuovo selfie e un nuovo codice. Dopo 5 visite, ricevi la stampa grande incorniciata della tua cartolina anni \'20.', en:'Post your selfie tagging @thegatsbyhideaway and receive a 10% discount code valid for the day (all year round). Each new visit requires a new selfie and a new code. After 5 visits, receive a large framed print of your 1920s postcard.' },
   'key.nota': { it:'I due sconti non sono cumulabili sullo stesso conto.', en:'The two discounts cannot be combined on the same bill.' },
   'key.galleria': { it:'Dentro il Rifugio', en:'Inside the Hideaway' },
 };
