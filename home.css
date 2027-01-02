@@ -188,6 +188,7 @@ section{padding:70px 0}
 .gallery{columns:3 230px;column-gap:14px;margin-top:20px}
 .gallery img{width:100%;height:auto;display:block;margin-bottom:14px;border:1px solid rgba(201,162,75,.4);border-radius:8px;background:#0b0f0c;break-inside:avoid}
 @media(max-width:560px){.gallery{columns:2 140px}}
+.pass-foto{width:100%;height:auto;display:block;border-radius:6px;margin:0 0 14px;border:1px solid rgba(201,162,75,.35);background:#0b0f0c}
 .sub-sez{font-family:var(--deco);font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);margin:30px 0 12px;font-weight:400}
 
 /* ---------- barra pulsanti fissa (sempre visibile, mobile + desktop) ---------- */
