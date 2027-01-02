@@ -102,9 +102,11 @@ window.I18N = {
   'key.vantaggi.t': { it:'Vantaggi & Sconti', en:'Club Privileges' },
   'key.fiche.t': { it:'Fiche Club · Sconto 5% · Edizione Limitata', en:'Club Token · 5% off · Limited Edition' },
   'key.fiche.d': { it:'Solo le prime 300 Fiche: il 5% di sconto è valido tutto l\'anno dal Martedì al Giovedì su tutte le consumazioni.', en:'Only the first 300 tokens: 5% off all year round from Tuesday to Thursday on all drinks and food.' },
-  'key.selfie.t': { it:'Selfie Social & Cartolina AI · Sconto 10%', en:'Social Selfie & AI Postcard · 10% off' },
-  'key.selfie.d': { it:'Posta il tuo selfie taggando @thegatsbyhideaway e ricevi un codice sconto del 10% valido per la giornata (tutto l\'anno). Ogni nuova visita richiede un nuovo selfie e un nuovo codice. Dopo 5 visite, ricevi la stampa grande incorniciata della tua cartolina anni \'20.', en:'Post your selfie tagging @thegatsbyhideaway and receive a 10% discount code valid for the day (all year round). Each new visit requires a new selfie and a new code. After 5 visits, receive a large framed print of your 1920s postcard.' },
-  'key.nota': { it:'I due sconti non sono cumulabili sullo stesso conto.', en:'The two discounts cannot be combined on the same bill.' },
+  'key.selfie.t': { it:'Selfie Social · Sconto 10%', en:'Social Selfie · 10% off' },
+  'key.selfie.d': { it:'Posta il tuo selfie taggando @thegatsbyhideaway e ricevi un codice sconto del 10% valido per la giornata (tutto l\'anno). Ogni nuova visita richiede un nuovo selfie e un nuovo codice. Cumulabile con la Fiche 5% (edizione limitata).', en:'Post your selfie tagging @thegatsbyhideaway and receive a 10% discount code valid for the day (all year round). Each new visit requires a new selfie and a new code. Can be combined with the 5% token (limited edition).' },
+  'key.cartolina.t': { it:'La Cartolina Ricordo · In Regalo', en:'The Keepsake Postcard · Our Gift' },
+  'key.cartolina.d': { it:'Un regalo a parte, che non ha nulla a che fare con lo sconto: basta un selfie al tavolo al locale per ricevere la tua cartolina in stile anni \'20. È nostra premura regalarla a chi la vuole.', en:'A separate gift, unrelated to the discount: just take a selfie at your table in the venue to receive your 1920s-style postcard. We are happy to give it to anyone who wants one.' },
+  'key.nota': { it:'I due sconti sono cumulabili sullo stesso conto: la Fiche 5% è a edizione limitata (solo le prime 300).', en:'The two discounts can be combined on the same bill: the 5% token is a limited edition (only the first 300).' },
   'key.galleria': { it:'Dentro il Rifugio', en:'Inside the Hideaway' },
 };
 
