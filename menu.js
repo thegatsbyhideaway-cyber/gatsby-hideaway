@@ -2,115 +2,115 @@ window.MENU = {
  "signature": [
   {
    "nome": "The Gatsby Fizz",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Frizzante e luminoso: gin dry, succo di limone fresco, un soffio di fiori di sambuco e top di bollicine. Un sorso elegante per aprire le feste di Jay Gatsby.",
    "img": "img/carta/the-gatsby-fizz.jpg"
   },
   {
    "nome": "Bee's Knees",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "«Bee's Knees» era lo slang anni Venti per ciò che è eccezionale: gin artigianale, miele millefiori dei Lessini e limone fresco in un equilibrio dorato.",
    "img": "img/carta/bee-s-knees.jpg"
   },
   {
    "nome": "Gin Rickey",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Un favorito del Proibizionismo: gin secco, acidità di lime spremuto al momento e soda cristallina per un brindisi agile e dissetante.",
    "img": "img/carta/gin-rickey.jpg"
   },
   {
    "nome": "The Jazz Age Sour",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Il calore e la profondità del bourbon whiskey si ammorbidiscono con una vellutata schiuma d'albume e limone fresco. Direttamente dalle sale da ballo del 1922.",
    "img": "img/carta/the-jazz-age-sour.jpg"
   },
   {
    "nome": "The Flapper",
-   "prezzo": 13,
+   "prezzo": "13,00",
    "desc": "Vivace ed elegante come le protagoniste dei ruggenti anni Venti: Champagne Brut, liquore alla pesca bianca e un tocco di limone.",
    "img": "img/carta/the-flapper.jpg"
   },
   {
    "nome": "Velvet Crush",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "La morbidezza della vodka premium e la dolcezza del liquore alla ciliegia marasca incontrano il contrasto fresco del lime. Sensuale e avvolgente.",
    "img": "img/carta/velvet-crush.jpg"
   },
   {
    "nome": "The Prohibition Punch",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Omaggio ai locali clandestini: rum scuro invecchiato, spremuta d'agrumi freschi, spezie dolci e gocce di Angostura per un sorso ricco e aromatico.",
    "img": "img/carta/the-prohibition-punch.jpg"
   },
   {
    "nome": "The Charleston Cooler",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Ispirato alla danza che ha definito un decennio: rum bianco, lime fresco, foglie di menta e la vivacità speziata del ginger ale.",
    "img": "img/carta/the-charleston-cooler.jpg"
   },
   {
    "nome": "The Gatsby Martini",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Il simbolo assoluto della raffinatezza: gin dry e vermouth extra dry serviti ghiacciati in coppa, con scorza di limone o oliva verde.",
    "img": "img/carta/the-gatsby-martini.jpg"
   },
   {
    "nome": "Ritz Royale",
-   "prezzo": 13,
+   "prezzo": "13,00",
    "desc": "Sontuoso come le hall dei grandi hotel parigini: Champagne Brut, nettare di pesca e una goccia di granatina artigianale.",
    "img": "img/carta/ritz-royale.jpg"
   },
   {
    "nome": "The Fitzgerald",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Omaggio all'autore del Grande Gatsby: gin dry, succo di limone fresco, sciroppo di zucchero e note speziate di Angostura bitters con scorza d'arancia.",
    "img": "img/carta/the-fitzgerald.jpg"
   },
   {
    "nome": "The Speakeasy",
-   "prezzo": 12,
+   "prezzo": "12,00",
    "desc": "Bourbon deciso, dolcezza calda di sciroppo d'acero e il profumo misterioso dell'acqua di rose: il segreto meglio custodito dietro la porta.",
    "img": "img/carta/the-speakeasy.jpg"
   },
   {
    "nome": "Midnight Blue",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Vodka cristallina, il blu intenso del curaçao e la freschezza del limone: un drink misterioso che ricorda le notti stellate di West Egg.",
    "img": "img/carta/midnight-blue.jpg"
   },
   {
    "nome": "Clover Club",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Grande protagonista dei salotti pre-Proibizionismo: gin dry, sciroppo artigianale ai lamponi, succo di limone fresco e una nuvola setosa d'albume.",
    "img": "img/carta/clover-club.jpg"
   },
   {
    "nome": "The Silent Whisper",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Intrigante come un segreto sussurrato: rum scuro speziato, lime, menta fresca, zenzero e un tocco di Angostura.",
    "img": "img/carta/the-silent-whisper.jpg"
   },
   {
    "nome": "Cherry Old Fashioned",
-   "prezzo": 12,
+   "prezzo": "12,00",
    "desc": "Bourbon ricco, vermouth rosso italiano, ciliegia al maraschino e bitter aromatici: un grande classico reinterpretato con carattere.",
    "img": "img/carta/cherry-old-fashioned.jpg"
   },
   {
    "nome": "The Bootlegger Cooler",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il drink del contrabbandiere: gin aromatico, lime fresco, menta pestata e top di soda. Agile, erbaceo e rinfrescante.",
    "img": "img/carta/the-bootlegger-cooler.jpg"
   },
   {
    "nome": "The Rum Runner",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Rum scuro e zucchero di canna grezzo per la struttura, ananas fresco e lime per l'equilibrio, chiuso da gocce di Angostura su ghiaccio tritato.",
    "img": "img/carta/the-rum-runner.jpg"
   },
   {
    "nome": "The Silk Stocking",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Elegante e affilato: vodka, triple sec, succo di mirtillo rosso (cranberry) e lime fresco servito in coppa Martini.",
    "img": "img/carta/the-silk-stocking.jpg"
   }
@@ -118,151 +118,151 @@ window.MENU = {
  "classici": [
   {
    "nome": "Negroni",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Tre parti uguali, servito sul ghiaccio. Il test di equilibrio di ogni bancone.",
    "img": "img/carta/negroni.jpg"
   },
   {
    "nome": "Boulevardier",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il Negroni con il bourbon al posto del gin: più rotondo e più dolce.",
    "img": "img/carta/boulevardier.jpg"
   },
   {
    "nome": "Hanky Panky",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Ada «Coley» Coleman, prima bar manager della storia al Savoy, lo creò per l'attore Charles Hawtrey. Gin e vermouth addolciscono il carattere erbaceo del Fernet: un grande classico ritrovato.",
    "img": "img/carta/hanky-panky.jpg"
   },
   {
    "nome": "Martinez",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il precursore del Martini: Old Tom gin, vermouth dolce, maraschino e un tocco di bitter. Aromatico, ricco, aristocratico.",
    "img": "img/carta/martinez.jpg"
   },
   {
    "nome": "Bronx",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Nato tra il Waldorf-Astoria e il quartiere del Bronx, è un cocktail saporito e morbido, servito senza guarnizione. Da shakerare, come vuole la tradizione, a ritmo di two-step.",
    "img": "img/carta/bronx.jpg"
   },
   {
    "nome": "Southside",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Il cocktail degli speakeasy per eccellenza: gin, lime, sciroppo e abbondante menta. Fresco e mentolato, è l'anima del South Side di Chicago.",
    "img": "img/carta/southside.jpg"
   },
   {
    "nome": "Tom Collins",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Un long drink della famiglia dei Collins, leggero e brillante: gin, limone e soda, con una ciliegina al maraschino. La ricetta compare già nei manuali dell'Ottocento.",
    "img": "img/carta/tom-collins.jpg"
   },
   {
    "nome": "Gin Fizz",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Fresco e spumeggiante, servito in un bicchiere alto: la semplicità di gin, limone, zucchero e soda, in equilibrio tra acidità e dolcezza.",
    "img": "img/carta/gin-fizz.jpg"
   },
   {
    "nome": "White Lady",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Harry MacElhone lo creò all'Harry's Bar di Parigi. Gin, triple sec e limone in equilibrio: agrumato, elegante, di una semplicità raffinata.",
    "img": "img/carta/white-lady.jpg"
   },
   {
    "nome": "Pink Lady",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Ispirato all'omonima commedia musicale di Broadway, è la variante rosata della White Lady: gin, granatina, limone e la seta dell'albume. Popolarissimo durante il Proibizionismo.",
    "img": "img/carta/pink-lady.jpg"
   },
   {
    "nome": "Pegu Club",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Nato nell'esclusivo Pegu Club di Rangoon e celebrato dal Savoy Cocktail Book: gin, curaçao e lime in un cocktail agrumato e speziato, dal fascino coloniale.",
    "img": "img/carta/pegu-club.jpg"
   },
   {
    "nome": "French 75",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il nome è un omaggio al cannone francese da 75 mm: stessa energia, ma tutta da bere. Gin e limone, completati dallo champagne. Entra nel Savoy Cocktail Book nel 1930.",
    "img": "img/carta/french-75.jpg"
   },
   {
    "nome": "Corpse Reviver N° 2",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Uno dei leggendari «rianima morti» per la mattina dopo. Harry Craddock avvertiva: «Quattro Corpse Reviver bevuti uno dopo l'altro uccideranno di nuovo il resuscitato».",
    "img": "img/carta/corpse-reviver-n-2.jpg"
   },
   {
    "nome": "The Last Word",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Un equilibrio perfetto tra l'erboristico della Chartreuse, la dolcezza del maraschino e l'acidità del lime. Un classico del Proibizionismo tornato alla ribalta grazie ai barman moderni.",
    "img": "img/carta/the-last-word.jpg"
   },
   {
    "nome": "Aviation",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Un cocktail floreale e agrumato: il gin si sposa con il maraschino e il limone, mentre la crème de violette gli regala il profumo e il colore del cielo al tramonto.",
    "img": "img/carta/aviation.jpg"
   },
   {
    "nome": "Sidecar",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "La leggenda lo vuole inventato per un ufficiale francese che arrivava al bar in sidecar. Cognac, arancia e limone, con il bordo del bicchiere zuccherato: un classico dal contrasto agrodolce.",
    "img": "img/carta/sidecar.jpg"
   },
   {
    "nome": "Old Fashioned",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Uno dei primi cocktail della storia, nato nel Kentucky. Whisky, zucchero e angostura: la ricetta più semplice, e per questo la più difficile da fare bene.",
    "img": "img/carta/old-fashioned.jpg"
   },
   {
    "nome": "Sazerac",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Il cocktail simbolo di New Orleans: whisky di segale, il profumo dell'assenzio, zucchero e bitter Peychaud. Un rito, prima ancora che una ricetta.",
    "img": "img/carta/sazerac.jpg"
   },
   {
    "nome": "Mint Julep",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il drink del Sud degli Stati Uniti: bourbon, menta pestata, zucchero e una montagna di ghiaccio tritato. Fresco e avvolgente, è il rito del Kentucky Derby fin dal 1875.",
    "img": "img/carta/mint-julep.jpg"
   },
   {
    "nome": "Ward Eight",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Tom Hussion lo creò per festeggiare l'elezione del candidato del Ward 8. Bourbon, agrumi e granatina: un Whiskey Sour evoluto, vivo e festoso.",
    "img": "img/carta/ward-eight.jpg"
   },
   {
    "nome": "Highball",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": "La semplicità fatta cocktail: distillato, soda e ghiaccio in un bicchiere alto. Nato nelle case di campagna inglesi, è diventato un'icona in Giappone e nel mondo.",
    "img": "img/carta/highball.jpg"
   },
   {
    "nome": "Blood and Sand",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Ispirato al film del 1922 con Rodolfo Valentino, unisce lo Scotch al Cherry Heering, al vermouth e all'arancia appena spremuta. Vellutato e agrumato.",
    "img": "img/carta/blood-and-sand.jpg"
   },
   {
    "nome": "Mary Pickford",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Un omaggio all'icona del cinema muto Mary Pickford: rum, ananas, maraschino e granatina per un drink tropicale e vellutato, con un pizzico di glamour di Hollywood.",
    "img": "img/carta/mary-pickford.jpg"
   },
   {
    "nome": "Hemingway Daiquiri",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Il drink di Ernest Hemingway all'El Floridita de L'Avana: rum bianco, lime, pompelmo e un tocco di maraschino. Agrumato, secco, senza zucchero aggiunto.",
    "img": "img/carta/hemingway-daiquiri.jpg"
   },
   {
    "nome": "Grasshopper",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Un dessert in bicchiere: menta, cacao e crema in una consistenza vellutata. Il modo più goloso di chiudere la serata.",
    "img": "img/carta/grasshopper.jpg"
   }
@@ -352,161 +352,161 @@ window.MENU = {
   {
    "sez": "Pomeriggio · 16–19",
    "nome": "Gatsby Afternoon Tea & Infusi",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": "Tè freddi o caldi aromatizzati, infusi e caffè speciali, accompagnati da crostoni gourmet o monoporzioni dolci.",
    "img": "img/carta/gatsby-afternoon-tea-infusi.jpg"
   },
   {
    "sez": "Pomeriggio · 16–19",
    "nome": "Il Segreto di Daisy",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": "Box per 2 persone: 2 mini club-sandwich al pollo affumicato con maionese al tartufo, patatine rustiche o piccola pasticceria al cioccolato. Se sei solo, al banco ricevi la porzione singola.",
    "img": "img/carta/il-segreto-di-daisy.jpg"
   },
   {
    "sez": "Pomeriggio · 16–19",
    "nome": "Taglieri Smart & Cicchetti",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Box per 2 persone: alzata a due piani con polpettine di carne, crostini con baccalà mantecato e mini brioche salate con Soppressa Veneta DOP e Monte Veronese. Se sei solo, al banco ricevi la porzione singola.",
    "img": "img/carta/taglieri-smart-cicchetti.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Il Gran Plateau «West Egg»",
-   "prezzo": 40,
+   "prezzo": "40,00",
    "desc": "Per 2 persone · Alzata in ottone a due piani con mini-tartare di manzo al coltello, vol-au-vent caldi con fonduta di Monte Veronese e tartufo, crocchette di risotto all'Amarone e brioche salata con Soppressa Veneta DOP.",
    "img": "img/carta/il-gran-plateau-west-egg.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Perle della Lessinia",
-   "prezzo": 26,
+   "prezzo": "26,00",
    "desc": "Ostriche fresche servite su ghiaccio tritato con riduzione al gin botanico, accompagnate da un calice di Lessini Durello Metodo Classico, il «champagne» dei Monti Lessini.",
    "img": "img/carta/perle-della-lessinia.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Mini-Bun & Slider Gourmet",
-   "prezzo": 14,
+   "prezzo": "14,00",
    "desc": "Piccoli panini brioche caldi da assemblare al momento: pulled pork all'Amarone, oppure salmone affumicato con burrata e lime.",
    "img": "img/carta/mini-bun-slider-gourmet.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere misto",
-   "prezzo": 14,
+   "prezzo": "14,00",
    "desc": "Per 1 persona · Salumi e formaggi con sottaceti, frutta secca, pane e grissini.",
    "img": "img/carta/tagliere-misto.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere Gran Degustazione",
-   "prezzo": 26,
+   "prezzo": "26,00",
    "desc": "Per 2 persone · Salumi e formaggi disposti a ventaglio con miele millefiori, confettura di fichi e noci.",
    "img": "img/carta/tagliere-gran-degustazione.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere Imperiale al Tartufo",
-   "prezzo": 38,
+   "prezzo": "38,00",
    "desc": "Per 3-4 persone · Il grande tagliere con salumi e formaggi selezionati, miele al tartufo, frutta secca e sottaceti.",
    "img": "img/carta/tagliere-imperiale-al-tartufo.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Percorso del Mese di Gatsby",
-   "prezzo": 60,
+   "prezzo": "60,00",
    "desc": "Menu degustazione di 4 portate (Antipasto, Risotto, Secondo e Dolce + calice di benvenuto) che cambia ogni mese seguendo le stagioni. La proposta del mese è consultabile sul sito o tramite QR code al tavolo.",
    "img": "img/carta/il-percorso-del-mese-di-gatsby.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Sigaro d'Avana",
-   "prezzo": 18,
+   "prezzo": "18,00",
    "desc": "Cialda al cacao e sesamo nero a forma di sigaro, farcita con spuma di baccalà mantecato, con «cenere» di olive nere e fumo sotto campana.",
    "img": "img/carta/il-sigaro-d-avana.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Ostriche «Rockefeller 1922»",
-   "prezzo": 32,
+   "prezzo": "32,00",
    "desc": "Ostriche gratinate al forno con crema di spinaci, burro alle erbe, panatura dorata e sfumatura all'assenzio.",
    "img": "img/carta/ostriche-rockefeller-1922.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Oro Rosso di Verona",
-   "prezzo": 18,
+   "prezzo": "18,00",
    "desc": "Carnaroli mantecato all'Amarone con riduzione al midollo e scaglie di Monte Veronese stravecchio 36 mesi.",
    "img": "img/carta/oro-rosso-di-verona.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Guancia all'Amarone",
-   "prezzo": 32,
+   "prezzo": "32,00",
    "desc": "Guancia di manzo brasata 12 ore nell'Amarone, servita su purè di patate al burro affumicato.",
    "img": "img/carta/guancia-all-amarone.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Grande Gatsby",
-   "prezzo": 50,
+   "prezzo": "50,00",
    "desc": "Filetto alla Rossini: medaglione di filetto su crostino dorato, scaloppa di foie gras e salsa al Madera e tartufo.",
    "img": "img/carta/il-grande-gatsby.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "La Valigetta del Contrabbandiere",
-   "prezzo": 120,
+   "prezzo": "120,00",
    "desc": "Valigetta vintage al tavolo: ostriche, tartare di manzo, caviale con blinis e panna acida.",
    "img": "img/carta/la-valigetta-del-contrabbandiere.jpg"
   },
   {
    "sez": "Dopocena · 23:30–03:00",
    "nome": "Toast «Charleston»",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Pane brioche imburrato con prosciutto cotto affumicato alla brace, Monte Veronese fuso e crema al tartufo nero, tagliato a bastoncini.",
    "img": "img/carta/toast-charleston.jpg"
   },
   {
    "sez": "Dopocena · 23:30–03:00",
    "nome": "Croque-Monsieur «Montmartre»",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Toast francese gratinato con besciamella al formaggio e noce moscata.",
    "img": "img/carta/croque-monsieur-montmartre.jpg"
   },
   {
    "sez": "Dopocena · 23:30–03:00",
    "nome": "Selezione «Mezzanotte»",
-   "prezzo": 12,
+   "prezzo": "12,00",
    "desc": "Zero cottura, si monta in trenta secondi: scaglie di Parmigiano e Monte Veronese stravecchio 36 mesi, cioccolato fondente 80% spezzato a mano, noci pecan caramellate e miele al tartufo.",
    "img": "img/carta/selezione-mezzanotte.jpg"
   },
   {
    "sez": "I Dolci",
    "nome": "L'Ultima Fiamma",
-   "prezzo": 12,
+   "prezzo": "12,00",
    "desc": "Sfera di cioccolato fondente 70% con foglia d'oro, fusa al tavolo con salsa calda al whisky torbato e caramello salato, cuore di gelato alla vaniglia.",
    "img": "img/carta/l-ultima-fiamma.jpg"
   },
   {
    "sez": "I Dolci",
    "nome": "Il Lingotto d'Oro",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": "Gold bullion. Lingotto di cremoso al cioccolato gianduia e nocciole su base croccante al sale, ricoperto da una sfoglia dorata: il richiamo ai lingotti di Fort Knox.",
    "img": "img/carta/il-lingotto-d-oro.jpg"
   },
   {
    "sez": "I Dolci",
    "nome": "La Pera Ubriaca",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": "Pera abate cotta nell'Amarone con cannella e chiodi di garofano, servita su crema al mascarpone e crumble al cacao.",
    "img": "img/carta/la-pera-ubriaca.jpg"
   },
   {
    "sez": "I Dolci",
    "nome": "Tiramisù «Il Clandestino»",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": "Nascosto in una tazza da tè in porcellana anni Venti, come gli alcolici clandestini del Proibizionismo: crema al mascarpone e savoiardi inzuppati al caffè espresso e liquore al caffè.",
    "img": "img/carta/tiramisu-il-clandestino.jpg"
   }
@@ -757,171 +757,171 @@ window.MENU = {
  "fuori_carta": [
   {
    "nome": "Americano",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Basil Smash",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Bellini",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Bloody Mary",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Campari Spritz",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   },
   {
    "nome": "Dark 'n' Stormy",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Espresso Martini",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": ""
   },
   {
    "nome": "Espresso Tonic",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   },
   {
    "nome": "Garibaldi (Soffice all'Arancia)",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Gin Tonic",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Hugo Spritz",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Limonata alla Lavanda",
-   "prezzo": 6,
+   "prezzo": "6,00",
    "desc": "",
    "img": "img/carta/limonata-alla-lavanda.jpg"
   },
   {
    "nome": "Long Island Iced Tea",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": ""
   },
   {
    "nome": "Margarita",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Mimosa",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Mocktail «The Gatsby»",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": "",
    "img": "img/carta/mocktail-the-gatsby.jpg"
   },
   {
    "nome": "Mojito",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Moscow Mule",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Paloma",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Paper Plane (Modern Classic)",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": ""
   },
   {
    "nome": "Penicillin",
-   "prezzo": 11,
+   "prezzo": "11,00",
    "desc": ""
   },
   {
    "nome": "Pornstar Martini",
-   "prezzo": 10,
+   "prezzo": "10,00",
    "desc": ""
   },
   {
    "nome": "Sex on the Beach",
-   "prezzo": 9,
+   "prezzo": "9,00",
    "desc": ""
   },
   {
    "nome": "Shirley Temple",
-   "prezzo": 6,
+   "prezzo": "6,00",
    "desc": ""
   },
   {
    "nome": "Smoked Old Fashioned",
-   "prezzo": 12,
+   "prezzo": "12,00",
    "desc": ""
   },
   {
    "nome": "Spritz",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   },
   {
    "nome": "Spritz al Rosmarino e Pompelmo",
-   "prezzo": 8,
+   "prezzo": "8,00",
    "desc": ""
   },
   {
    "nome": "Spritz analcolico",
-   "prezzo": 6,
+   "prezzo": "6,00",
    "desc": ""
   },
   {
    "nome": "Tropical Sunset",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   },
   {
    "nome": "Tè alla Pesca",
-   "prezzo": 6,
+   "prezzo": "6,00",
    "desc": "",
    "img": "img/carta/te-alla-pesca.jpg"
   },
   {
    "nome": "Vanilla Soda",
-   "prezzo": 6,
+   "prezzo": "6,00",
    "desc": "",
    "img": "img/carta/vanilla-soda.jpg"
   },
   {
    "nome": "Virgin Gin Tonic",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   },
   {
    "nome": "Virgin Mojito",
-   "prezzo": 7,
+   "prezzo": "7,00",
    "desc": ""
   }
  ]
