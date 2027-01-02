@@ -86,6 +86,25 @@ window.I18N = {
   'cast.ok': { it:'Grazie! Abbiamo ricevuto la tua candidatura: ti ricontattiamo presto.', en:'Thank you! We have received your application and will get back to you soon.' },
   'cast.errore': { it:'Invio non riuscito. Riprova o scrivici su WhatsApp.', en:'Sending failed. Please try again or message us on WhatsApp.' },
   'form.invio': { it:'Invio in corso…', en:'Sending…' },
+
+  /* ---- The Gatsby Secret Key · La Caccia al Rifugio Segreto ---- */
+  'key.over': { it:'La chiave del rifugio', en:'The key to the hideout' },
+  'key.title': { it:'The Gatsby Secret Key', en:'The Gatsby Secret Key' },
+  'key.sub': { it:'Tre indizi, tre parole d\'ordine e due privilegi esclusivi per chi sa tenere un segreto.', en:'Three clues, three passwords, and two exclusive privileges for those who can keep a secret.' },
+  'key.pass1.t': { it:'Pass 01 · L\'Ingresso', en:'Pass 01 · The Entrance' },
+  'key.pass1.d': { it:'Segui @thegatsbyhideaway su Instagram o TikTok per sbloccare la Parola d\'Ordine n. 1 e ritirare il gettone del club all\'ingresso.', en:'Follow @thegatsbyhideaway on Instagram or TikTok to unlock Password #1 and claim your club token at the door.' },
+  'key.pass1.btn': { it:'Segui & Sblocca Indizio 1', en:'Follow & Unlock Clue 1' },
+  'key.pass2.t': { it:'Pass 02 · La Strada per il Rifugio', en:'Pass 02 · The Road to the Hideaway' },
+  'key.pass2.d': { it:'Guarda il video POV sul nostro canale YouTube ufficiale per scoprire il codice della cassetta a combinazione in Vicolo Gatto (Verona) e leggere la Parola d\'Ordine n. 2.', en:'Watch the POV video on our official YouTube channel to find the lockbox combination code in Vicolo Gatto (Verona) and reveal Password #2.' },
+  'key.pass2.btn': { it:'Vai al Video YouTube', en:'Watch on YouTube' },
+  'key.pass3.t': { it:'Pass 03 · La Pesca del Contrabbandiere', en:'Pass 03 · The Bootlegger\'s Draw' },
+  'key.pass3.d': { it:'Ordina uno dei 19 Signature Cocktail al bancone e pesca un sottobicchiere dallo scrigno segreto per trovare la Parola d\'Ordine n. 3 che apre le porte della Sala VIP.', en:'Order any of our 19 Signature Cocktails at the bar and draw a coaster from the secret chest to uncover Password #3, granting access to our VIP Lounge.' },
+  'key.vantaggi.t': { it:'Vantaggi & Sconti', en:'Club Privileges' },
+  'key.fiche.t': { it:'Fiche Club · Sconto 5%', en:'Club Token · 5% off' },
+  'key.fiche.d': { it:'Valida tutto l\'anno dal Martedì al Giovedì su tutte le consumazioni.', en:'Valid all year round from Tuesday to Thursday on all drinks and food.' },
+  'key.selfie.t': { it:'Selfie Social & Cartolina AI · Sconto 10%', en:'Social Selfie & AI Postcard · 10% off' },
+  'key.selfie.d': { it:'Posta il tuo scatto taggando @thegatsbyhideaway, compila il form e ottieni il 10% di sconto (valido tutto l\'anno, non cumulabile con la Fiche 5%). Dopo 5 visite, ricevi la stampa grande incorniciata della tua cartolina anni \'20.', en:'Snap a photo inside the venue or get your 1920s AI postcard, tag @thegatsbyhideaway on Instagram, and register online to receive 10% off (valid all year round; cannot be combined with the 5% token). After 5 visits, receive a large framed print of your 1920s postcard.' },
+  'key.nota': { it:'I due sconti non sono cumulabili sullo stesso conto.', en:'The two discounts cannot be combined on the same bill.' },
 };
 
 (function(){
