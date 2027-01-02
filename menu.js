@@ -119,19 +119,19 @@ window.MENU = {
   {
    "nome": "Negroni",
    "prezzo": "9,00",
-   "desc": "Tre parti uguali, servito sul ghiaccio. Il test di equilibrio di ogni bancone.",
+   "desc": "Gin, Vermouth rosso e Bitter in tre parti uguali, servito sul ghiaccio. Il test di equilibrio di ogni bancone.",
    "img": "img/carta/negroni.jpg"
   },
   {
    "nome": "Boulevardier",
    "prezzo": "10,00",
-   "desc": "Il Negroni con il bourbon al posto del gin: più rotondo e più dolce.",
+   "desc": "Il Negroni con il bourbon al posto del gin, unito a Vermouth rosso e Bitter: più rotondo e avvolgente.",
    "img": "img/carta/boulevardier.jpg"
   },
   {
    "nome": "Hanky Panky",
    "prezzo": "10,00",
-   "desc": "Ada «Coley» Coleman, prima bar manager della storia al Savoy, lo creò per l'attore Charles Hawtrey. Gin e vermouth addolciscono il carattere erbaceo del Fernet: un grande classico ritrovato.",
+   "desc": "Ada «Coley» Coleman, prima bar manager al Savoy, lo creò per l'attore Charles Hawtrey. Gin e vermouth dolce addolciscono il carattere erbaceo del Fernet: un grande classico ritrovato.",
    "img": "img/carta/hanky-panky.jpg"
   },
   {
@@ -143,13 +143,13 @@ window.MENU = {
   {
    "nome": "Bronx",
    "prezzo": "9,00",
-   "desc": "Nato tra il Waldorf-Astoria e il quartiere del Bronx, è un cocktail saporito e morbido, servito senza guarnizione. Da shakerare, come vuole la tradizione, a ritmo di two-step.",
+   "desc": "Nato tra il Waldorf-Astoria e il quartiere del Bronx: gin, vermouth dolce e dry, succo d'arancia fresco. Da shakerare, come vuole la tradizione, a ritmo di two-step.",
    "img": "img/carta/bronx.jpg"
   },
   {
    "nome": "Southside",
    "prezzo": "9,00",
-   "desc": "Il cocktail degli speakeasy per eccellenza: gin, lime, sciroppo e abbondante menta. Fresco e mentolato, è l'anima del South Side di Chicago.",
+   "desc": "Il cocktail degli speakeasy per eccellenza: gin, lime, sciroppo di zucchero e abbondante menta. Fresco e mentolato, è l'anima del South Side di Chicago.",
    "img": "img/carta/southside.jpg"
   },
   {
@@ -184,20 +184,20 @@ window.MENU = {
   },
   {
    "nome": "French 75",
-   "prezzo": "10,00",
-   "desc": "Il nome è un omaggio al cannone francese da 75 mm: stessa energia, ma tutta da bere. Gin e limone, completati dallo champagne. Entra nel Savoy Cocktail Book nel 1930.",
+   "prezzo": "12,00",
+   "desc": "Il nome è un omaggio al cannone francese da 75 mm: stessa energia, ma tutta da bere. Gin e limone fresco, completati dallo Champagne. Entra nel Savoy Cocktail Book nel 1930.",
    "img": "img/carta/french-75.jpg"
   },
   {
    "nome": "Corpse Reviver N° 2",
    "prezzo": "11,00",
-   "desc": "Uno dei leggendari «rianima morti» per la mattina dopo. Harry Craddock avvertiva: «Quattro Corpse Reviver bevuti uno dopo l'altro uccideranno di nuovo il resuscitato».",
+   "desc": "Gin, Cointreau, Lillet Blanc, limone fresco e un soffio d'assenzio. Uno dei leggendari «rianima morti» per la mattina dopo: Harry Craddock avvertiva che berne quattro di fila avrebbe ucciso di nuovo il resuscitato.",
    "img": "img/carta/corpse-reviver-n-2.jpg"
   },
   {
    "nome": "The Last Word",
    "prezzo": "11,00",
-   "desc": "Un equilibrio perfetto tra l'erboristico della Chartreuse, la dolcezza del maraschino e l'acidità del lime. Un classico del Proibizionismo tornato alla ribalta grazie ai barman moderni.",
+   "desc": "Un equilibrio perfetto tra l'erboristico della Chartreuse Verde, la dolcezza del maraschino, il gin e l'acidità del lime. Un classico del Proibizionismo tornato alla ribalta.",
    "img": "img/carta/the-last-word.jpg"
   },
   {
@@ -209,19 +209,19 @@ window.MENU = {
   {
    "nome": "Sidecar",
    "prezzo": "10,00",
-   "desc": "La leggenda lo vuole inventato per un ufficiale francese che arrivava al bar in sidecar. Cognac, arancia e limone, con il bordo del bicchiere zuccherato: un classico dal contrasto agrodolce.",
+   "desc": "La leggenda lo vuole inventato per un ufficiale francese che arrivava al bar in sidecar. Cognac, triple sec e limone, con il bordo del bicchiere zuccherato: un classico dal contrasto agrodolce.",
    "img": "img/carta/sidecar.jpg"
   },
   {
    "nome": "Old Fashioned",
    "prezzo": "10,00",
-   "desc": "Uno dei primi cocktail della storia, nato nel Kentucky. Whisky, zucchero e angostura: la ricetta più semplice, e per questo la più difficile da fare bene.",
+   "desc": "Uno dei primi cocktail della storia, nato nel Kentucky. Bourbon whiskey, zucchero e Angostura: la ricetta più semplice, e per questo la più difficile da fare bene.",
    "img": "img/carta/old-fashioned.jpg"
   },
   {
    "nome": "Sazerac",
    "prezzo": "11,00",
-   "desc": "Il cocktail simbolo di New Orleans: whisky di segale, il profumo dell'assenzio, zucchero e bitter Peychaud. Un rito, prima ancora che una ricetta.",
+   "desc": "Il cocktail simbolo di New Orleans: whisky di segale (Rye), il profumo dell'assenzio, zucchero e bitter Peychaud. Un rito, prima ancora che una ricetta.",
    "img": "img/carta/sazerac.jpg"
   },
   {
@@ -233,37 +233,37 @@ window.MENU = {
   {
    "nome": "Ward Eight",
    "prezzo": "10,00",
-   "desc": "Tom Hussion lo creò per festeggiare l'elezione del candidato del Ward 8. Bourbon, agrumi e granatina: un Whiskey Sour evoluto, vivo e festoso.",
+   "desc": "Tom Hussion lo creò per festeggiare l'elezione del candidato del Ward 8. Bourbon, succo d'arancia, limone e granatina: un Whiskey Sour evoluto, vivo e festoso.",
    "img": "img/carta/ward-eight.jpg"
   },
   {
    "nome": "Highball",
-   "prezzo": "8,00",
-   "desc": "La semplicità fatta cocktail: distillato, soda e ghiaccio in un bicchiere alto. Nato nelle case di campagna inglesi, è diventato un'icona in Giappone e nel mondo.",
+   "prezzo": "9,00",
+   "desc": "La semplicità fatta cocktail: whisky selezionato, soda cristallina e ghiaccio in un bicchiere alto. Nato nelle case di campagna inglesi, è diventato un'icona nel mondo.",
    "img": "img/carta/highball.jpg"
   },
   {
    "nome": "Blood and Sand",
    "prezzo": "10,00",
-   "desc": "Ispirato al film del 1922 con Rodolfo Valentino, unisce lo Scotch al Cherry Heering, al vermouth e all'arancia appena spremuta. Vellutato e agrumato.",
+   "desc": "Ispirato al film del 1922 con Rodolfo Valentino, unisce lo Scotch whisky al Cherry Heering, al vermouth rosso e all'arancia appena spremuta. Vellutato e agrumato.",
    "img": "img/carta/blood-and-sand.jpg"
   },
   {
    "nome": "Mary Pickford",
    "prezzo": "10,00",
-   "desc": "Un omaggio all'icona del cinema muto Mary Pickford: rum, ananas, maraschino e granatina per un drink tropicale e vellutato, con un pizzico di glamour di Hollywood.",
+   "desc": "Un omaggio all'icona del cinema muto Mary Pickford: rum bianco, succo d'ananas, maraschino e granatina per un drink tropicale e vellutato, con un pizzico di glamour di Hollywood.",
    "img": "img/carta/mary-pickford.jpg"
   },
   {
    "nome": "Hemingway Daiquiri",
    "prezzo": "10,00",
-   "desc": "Il drink di Ernest Hemingway all'El Floridita de L'Avana: rum bianco, lime, pompelmo e un tocco di maraschino. Agrumato, secco, senza zucchero aggiunto.",
+   "desc": "Il drink di Ernest Hemingway all'El Floridita de L'Avana: rum bianco, lime, pompelmo rosa e un tocco di maraschino. Agrumato, secco, senza zucchero aggiunto.",
    "img": "img/carta/hemingway-daiquiri.jpg"
   },
   {
    "nome": "Grasshopper",
    "prezzo": "9,00",
-   "desc": "Un dessert in bicchiere: menta, cacao e crema in una consistenza vellutata. Il modo più goloso di chiudere la serata.",
+   "desc": "Un dessert in bicchiere: crème de menthe verde, crème de cacao bianca e panna fresca in una consistenza vellutata. Il modo più goloso di chiudere la serata.",
    "img": "img/carta/grasshopper.jpg"
   }
  ],
