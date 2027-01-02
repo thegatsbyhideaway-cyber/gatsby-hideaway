@@ -511,82 +511,169 @@ window.MENU = {
    "img": "img/carta/tiramisu-il-clandestino.jpg"
   }
  ],
+ "champagne": {
+  "titolo": "Champagne & Bollicine d'Époque",
+  "titolo_en": "Champagne & Vintage Bubbles",
+  "descrizione": "Serviti alla temperatura ideale in coppa anni '20 o flûte di cristallo.",
+  "descrizione_en": "Served at the ideal temperature in 1920s coupe glasses or crystal flutes.",
+  "gruppi": [
+   {
+    "titolo": "Al Calice & Bottiglia",
+    "titolo_en": "By the Glass & Bottle",
+    "voci": [
+     {
+      "nome": "Champagne Brut Rosé",
+      "desc": "Note di frutti rossi e rosa canina, perlage fine ed elegante.",
+      "desc_en": "Notes of wild berries and rosehip with a fine, elegant perlage.",
+      "calice": "14,00",
+      "bottiglia": "75,00"
+     },
+     {
+      "nome": "Moët & Chandon Impérial",
+      "desc": "L'icona del 1920: vivace, fruttato e perfettamente equilibrato.",
+      "desc_en": "The 1920s icon: vibrant, fruity, and seamlessly balanced.",
+      "calice": "15,00",
+      "bottiglia": "85,00"
+     }
+    ]
+   },
+   {
+    "titolo": "La Cantina di Gatsby — Solo Bottiglia (75 cl)",
+    "titolo_en": "Gatsby’s Cellar — Bottle Only (75 cl)",
+    "voci": [
+     {
+      "nome": "Pommery Brut Royal",
+      "desc": "Fresco, agrumato e vibrante, ideale per iniziare la serata.",
+      "desc_en": "Crisp, citrusy, and lively—the perfect way to start the night.",
+      "bottiglia": "75,00"
+     },
+     {
+      "nome": "Laurent-Perrier La Cuvée",
+      "desc": "Purezza e finezza a prevalenza Chardonnay, con note di pesca bianca.",
+      "desc_en": "Chardonnay-driven purity and finesse with white peach notes.",
+      "bottiglia": "80,00"
+     },
+     {
+      "nome": "Taittinger Brut Réserve",
+      "desc": "Delicato ed elegante, con sentori di brioche, miele e fiori bianchi.",
+      "desc_en": "Delicate and refined, featuring hints of brioche, honey, and white blossoms.",
+      "bottiglia": "85,00"
+     },
+     {
+      "nome": "Veuve Clicquot Yellow Label",
+      "desc": "Strutturato e avvolgente, con il celebre tocco deciso di Pinot Nero.",
+      "desc_en": "Full-bodied and structured with its signature Pinot Noir strength.",
+      "bottiglia": "95,00"
+     },
+     {
+      "nome": "Bollinger Special Cuvée",
+      "desc": "Intenso, complesso e speziato, affinato in legno secondo tradizione.",
+      "desc_en": "Intense, complex, and spiced, traditionally aged in oak casks.",
+      "bottiglia": "105,00"
+     },
+     {
+      "nome": "Dom Pérignon Vintage",
+      "desc": "Millesimato d'eccellenza, dal carattere setoso, complesso e inconfondibile.",
+      "desc_en": "Prestigious vintage cuvée with a silky, complex, and unmistakable character.",
+      "bottiglia": "320,00"
+     },
+     {
+      "nome": "Krug Grande Cuvée",
+      "desc": "Sinfonia di oltre 120 vini di diverse annate: opulento e indimenticabile.",
+      "desc_en": "A symphony of over 120 wines from different years: opulent and unforgettable.",
+      "bottiglia": "360,00"
+     },
+     {
+      "nome": "Louis Roederer Cristal",
+      "desc": "Il simbolo assoluto del lusso, cristallino, setoso e di infinita persistenza.",
+      "desc_en": "The ultimate symbol of luxury—crystalline, silky, with endless persistence.",
+      "bottiglia": "420,00"
+     }
+    ]
+   }
+  ]
+ },
+ "vini": {
+  "titolo": "La Cantina di Gatsby — Vini & Bollicine Italiane",
+  "titolo_en": "Gatsby’s Cellar — Italian Wines & Sparkling",
+  "descrizione": "Una selezione dedicata alle eccellenze di Verona e ai grandi classici italiani.",
+  "descrizione_en": "A curated selection showcasing Verona’s finest terroir and iconic Italian classics.",
+  "gruppi": [
+   {
+    "titolo": "Al Calice & Bottiglia",
+    "titolo_en": "By the Glass & Bottle",
+    "voci": [
+     {
+      "nome": "Valdobbiadene Prosecco Superiore DOCG",
+      "desc": "Fresco, floreale e vivace, con delicate note di mela verde e pera.",
+      "desc_en": "Crisp, floral, and lively with delicate notes of green apple and pear.",
+      "calice": "7,00",
+      "bottiglia": "36,00"
+     },
+     {
+      "nome": "Franciacorta Brut DOCG",
+      "desc": "Metodo Classico italiano elegante, con sentori di crosta di pane e agrumi.",
+      "desc_en": "Elegant Italian Traditional Method sparkling wine with brioche and citrus notes.",
+      "calice": "10,00",
+      "bottiglia": "55,00"
+     },
+     {
+      "nome": "Lugana DOC",
+      "desc": "Bianco sapido e minerale del Lago di Garda, con profumi di fiori bianchi e mandorla.",
+      "desc_en": "Mineral and savory Lake Garda white wine with aromas of white blossoms and almond.",
+      "calice": "8,00",
+      "bottiglia": "40,00"
+     },
+     {
+      "nome": "Bardolino Chiaretto Classico DOC",
+      "desc": "Rosé veronese fresco e fragrante, con note di piccoli frutti di bosco e pesca.",
+      "desc_en": "Fresh and fragrant Veronese rosé with hints of wild berries and white peach.",
+      "calice": "7,50",
+      "bottiglia": "36,00"
+     },
+     {
+      "nome": "Valpolicella Ripasso Classico Superiore DOC",
+      "desc": "Rosso morbido e avvolgente, ripassato sulle vinacce dell'Amarone con note di ciliegia matura.",
+      "desc_en": "Velvety red wine refermented on Amarone grape skins with rich ripe cherry notes.",
+      "calice": "9,00",
+      "bottiglia": "45,00"
+     },
+     {
+      "nome": "Amarone della Valpolicella Classico DOCG",
+      "desc": "Il re dei vini veronesi: intenso, strutturato, con sentori di frutta appassita, cacao e spezie.",
+      "desc_en": "The king of Verona’s wines: bold and full-bodied with dried fruit, cocoa, and spice notes.",
+      "calice": "14,00",
+      "bottiglia": "80,00"
+     }
+    ]
+   },
+   {
+    "titolo": "Selezioni & Riserve — Solo Bottiglia (75 cl)",
+    "titolo_en": "Selections & Reserves — Bottle Only (75 cl)",
+    "voci": [
+     {
+      "nome": "Soave Classico DOC",
+      "desc": "Bianco vulcanico elegante e persistente, con note di biancospino e agrumi.",
+      "desc_en": "Elegant, persistent volcanic white wine with hawthorn and citrus nuances.",
+      "bottiglia": "38,00"
+     },
+     {
+      "nome": "Franciacorta Satèn / Rosé DOCG",
+      "desc": "Bollicina cremosa e setosa, ideale per accompagnare l'aperitivo rinforzato o la cena.",
+      "desc_en": "Creamy and silky sparkling cuvée, ideal with gourmet platters or dinner.",
+      "bottiglia": "65,00"
+     },
+     {
+      "nome": "Amarone della Valpolicella Riserva DOCG",
+      "desc": "Lungo affinamento in legno per un vino monumentale, perfetto con i grandi piatti della Sala VIP.",
+      "desc_en": "Extended oak aging for a monumental red, tailored for VIP Lounge main courses.",
+      "bottiglia": "130,00"
+     }
+    ]
+   }
+  ]
+ },
  "bottiglie": [
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Champagne Brut Rosé",
-   "prezzo": "12,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Veuve Clicquot Yellow Label",
-   "prezzo": "14,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Moët & Chandon Impérial",
-   "prezzo": "13,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Bollinger Special Cuvée",
-   "prezzo": "15,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Taittinger Brut Réserve",
-   "prezzo": "13,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Laurent-Perrier La Cuvée",
-   "prezzo": "12,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Pommery Brut Royal",
-   "prezzo": "12,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Dom Pérignon Vintage",
-   "prezzo": "45,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Krug Grande Cuvée",
-   "prezzo": "50,00"
-  },
-  {
-   "sez": "Champagne & Bollicine",
-   "nome": "Louis Roederer Cristal",
-   "prezzo": "55,00"
-  },
-  {
-   "sez": "Vini al calice",
-   "nome": "Prosecco di Valdobbiadene",
-   "prezzo": "6,00"
-  },
-  {
-   "sez": "Vini al calice",
-   "nome": "Lugana",
-   "prezzo": "7,00"
-  },
-  {
-   "sez": "Vini al calice",
-   "nome": "Valpolicella Classico",
-   "prezzo": "6,00"
-  },
-  {
-   "sez": "Vini al calice",
-   "nome": "Valpolicella Ripasso",
-   "prezzo": "8,00"
-  },
-  {
-   "sez": "Vini al calice",
-   "nome": "Amarone della Valpolicella",
-   "prezzo": "16,00"
-  },
   {
    "sez": "Birre & 0%",
    "nome": "Speakeasy Prohibition Ale",

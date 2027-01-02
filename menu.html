@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=5">
+<link rel="stylesheet" href="home.css?v=6">
 </head>
 <body>
 
@@ -68,7 +68,7 @@
       <p>Lun–Mar chiuso · Mer–Gio 16–02 · Ven–Sab 16–03 · Dom 16–24</p>
     </div>
   </div>
-  <p class="copy">© 2026 The Gatsby Hideaway · Bevi responsabilmente · Vietata la vendita di alcolici ai minori di 18 anni</p>
+  <p class="copy">© 2026 The Gatsby Hideaway · <a href="privacy.html" style="color:inherit">Privacy</a> · Bevi responsabilmente · Vietata la vendita di alcolici ai minori di 18 anni</p>
 </footer>
 
 <!-- ===== BARRA PULSANTI FISSA (mobile) ===== -->
@@ -79,108 +79,192 @@
   <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
 </nav>
 
-<script src="menu.js?v=4"></script>
+<script src="menu.js?v=5"></script>
 <script src="config.js?v=5"></script>
-<script src="lingua.js?v=3"></script>
+<script src="lingua.js?v=4"></script>
 <script>
 (function(){
   var M = window.MENU || {};
+  var T = {
+    it: {
+      signature: 'I Signature di Gatsby', signature_d: 'Le 19 creazioni della casa.',
+      classici: 'I Classici 1920', classici_d: 'Le 25 ricette che hanno attraversato il secolo.',
+      spritz: 'Gli Spritz di Gatsby', spritz_d: 'Il rito veneziano in chiave anni Venti · 16:00–20:30.',
+      gintonic: 'Gin & Tonic Sartoriali', gintonic_d: 'Quattro abbinamenti guidati.',
+      stuzzicheria: 'Sfizi da Banco', stuzzicheria_d: 'Tutto il giorno al banco.',
+      fuori: 'Fuori carta · su richiesta', fuori_d: 'Altri classici disponibili su richiesta, se gli ingredienti sono in casa.',
+      birre: 'Birre & 0%', caffe: 'Caffè & Dopocena',
+      fasce: {
+        'Pomeriggio · 16–19': 'Pomeriggio · 16–19',
+        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Taglieri · 19–22:30',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'Cena & Spettacolo · Sala VIP · 20:30',
+        'Dopocena · 23:30–03:00': 'Dopocena · 23:30–03:00',
+        'I Dolci': 'I Dolci'
+      },
+      filtri: {tutto:'Tutto', signature:'Signature', classici:'Classici 1920', spritz:'Spritz', gintonic:'Gin & Tonic', bottiglie:'Bollicine & Vini', cucina:'Cucina', fuori:'Fuori carta'}
+    },
+    en: {
+      signature: 'Gatsby’s Signatures', signature_d: 'The house’s 19 creations.',
+      classici: '1920 Classics', classici_d: 'The 25 recipes that crossed the century.',
+      spritz: 'Gatsby’s Spritzes', spritz_d: 'The Venetian ritual, 1920s style · 4:00–8:30 pm.',
+      gintonic: 'Tailored Gin & Tonics', gintonic_d: 'Four guided pairings.',
+      stuzzicheria: 'Bar Snacks', stuzzicheria_d: 'All day at the bar.',
+      fuori: 'Off-menu · on request', fuori_d: 'Other classics available on request, when the ingredients are in stock.',
+      birre: 'Beers & 0% ABV', caffe: 'Coffee & After-Dinner',
+      fasce: {
+        'Pomeriggio · 16–19': 'Afternoon · 4–7 pm',
+        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Boards · 7–10:30 pm',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'Dinner & Show · VIP Room · 8:30 pm',
+        'Dopocena · 23:30–03:00': 'After Dinner · 11:30 pm–3 am',
+        'I Dolci': 'Desserts'
+      },
+      filtri: {tutto:'All', signature:'Signature', classici:'1920 Classics', spritz:'Spritz', gintonic:'Gin & Tonic', bottiglie:'Sparkling & Wine', cucina:'Kitchen', fuori:'Off-menu'}
+    }
+  };
 
-  function riga(c){
-    var prezzo = (c.prezzo==null||c.prezzo==='') ? '' : '<span class="prezzo">€ '+c.prezzo+'</span>';
-    var desc = c.desc ? '<span class="desc">'+c.desc+'</span>' : '';
-    var foto = c.img ? '<img class="menu-foto" src="'+c.img+'" alt="'+c.nome+'" loading="lazy">' : '<span class="menu-foto vuota"></span>';
-    return '<div class="menu-riga">'+foto+'<span class="menu-testo"><span class="menu-testa"><span class="nome">'+c.nome+'</span>'+prezzo+'</span>'+desc+'</span></div>';
+  function lang(){
+    try { return localStorage.getItem('gh-lang') || 'it'; } catch(e){ return 'it'; }
+  }
+  function val(obj, base, l){
+    if(l === 'en' && obj[base + '_en']) return obj[base + '_en'];
+    return obj[base] || '';
+  }
+  function fmt(v, l){
+    v = String(v);
+    return l === 'en' ? v.replace(',', '.') : v;
+  }
+  function slug(s){
+    return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  function prezzi(c, l){
+    var out = [];
+    if(c.calice) out.push('<span class="prezzo">' + (l === 'en' ? 'Glass' : 'Calice') + ' € ' + fmt(c.calice, l) + '</span>');
+    if(c.bottiglia) out.push('<span class="prezzo">' + (c.calice ? (l === 'en' ? 'Bottle' : 'Bottiglia') + ' ' : '') + '€ ' + fmt(c.bottiglia, l) + '</span>');
+    return out.length ? '<span class="prezzi">' + out.join('') + '</span>' : '';
+  }
+  function riga(c, l){
+    var nome = val(c, 'nome', l);
+    var desc = val(c, 'desc', l);
+    var foto = c.img ? '<img class="menu-foto" src="' + c.img + '" alt="' + nome + '" loading="lazy">' : '<span class="menu-foto vuota"></span>';
+    var descHtml = desc ? '<span class="desc">' + desc + '</span>' : '';
+    if(c.calice || c.bottiglia){
+      return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span></span>' + descHtml + prezzi(c, l) + '</span></div>';
+    }
+    var prezzo = (c.prezzo == null || c.prezzo === '') ? '' : '<span class="prezzo">€ ' + fmt(c.prezzo, l) + '</span>';
+    return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span>' + prezzo + '</span>' + descHtml + '</span></div>';
   }
   function sez(id, nome, items, descr){
     if(!items || !items.length) return '';
-    return '<div class="menu-sez" id="'+id+'" data-filtro="'+id+'"><h2>'+nome+'</h2>'+(descr?'<p class="sez-desc">'+descr+'</p>':'')+items.map(riga).join('')+'</div>';
+    return '<div class="menu-sez" id="' + id + '" data-filtro="' + id + '"><h2>' + nome + '</h2>' + (descr ? '<p class="sez-desc">' + descr + '</p>' : '') + items.map(function(c){ return riga(c, currentLang); }).join('') + '</div>';
   }
-  function groupSez(id, nome, descr, groups){
-    // groups = [{titolo, items}]
-    if(!groups.length) return '';
+  function special(sec, id, l){
+    if(!sec || !sec.gruppi || !sec.gruppi.length) return '';
     var inner = '';
-    groups.forEach(function(g){
-      if(g.items && g.items.length){
-        inner += '<h3 class="sub-sez">'+g.titolo+'</h3>' + g.items.map(riga).join('');
-      }
+    sec.gruppi.forEach(function(g){
+      if(!g.voci || !g.voci.length) return;
+      inner += '<h3 class="sub-sez">' + val(g, 'titolo', l) + '</h3>' + g.voci.map(function(c){ return riga(c, l); }).join('');
     });
-    return '<div class="menu-sez" id="'+id+'" data-filtro="'+id+'"><h2>'+nome+'</h2>'+(descr?'<p class="sez-desc">'+descr+'</p>':'')+inner+'</div>';
+    return '<div class="menu-sez" id="' + id + '" data-filtro="' + id + '"><h2>' + val(sec, 'titolo', l) + '</h2>' + (val(sec, 'descrizione', l) ? '<p class="sez-desc">' + val(sec, 'descrizione', l) + '</p>' : '') + inner + '</div>';
   }
 
-  // raggruppa cucina per fascia
-  var cucinaByFascia = {};
-  (M.cucina||[]).forEach(function(c){ (cucinaByFascia[c.sez] = cucinaByFascia[c.sez]||[]).push(c); });
-  var fasciaOrder = ['Pomeriggio · 16–19','Aperitivo & Taglieri · 19–22:30','Cena & Spettacolo · Sala VIP · 20:30','Dopocena · 23:30–03:00','I Dolci'];
+  var currentLang = lang();
+  var filtroAttivo = 'tutto';
 
-  // raggruppa bottiglie
-  var botBySez = {};
-  (M.bottiglie||[]).forEach(function(c){ (botBySez[c.sez] = botBySez[c.sez]||[]).push(c); });
-  var botOrder = ['Champagne & Bollicine','Vini al calice','Birre & 0%','Caffè & Dopocena'];
+  function build(){
+    var l = currentLang;
+    var t = T[l] || T.it;
+    var html = '';
 
-  var html = '';
-  html += sez('signature','I Signature di Gatsby', M.signature, 'Le 19 creazioni della casa.');
-  html += sez('classici','I Classici 1920', M.classici, 'Le 25 ricette che hanno attraversato il secolo.');
-  html += sez('spritz','Gli Spritz di Gatsby', M.spritz, 'Il rito veneziano in chiave anni Venti · 16:00–20:30.');
-  html += sez('gintonic','Gin & Tonic Sartoriali', M.gintonic, 'Quattro abbinamenti guidati.');
-  html += sez('stuzzicheria','Sfizi da Banco', M.stuzzicheria, 'Tutto il giorno al banco.');
+    // cucina e bottiglie raggruppate per sezione
+    var cucinaByFascia = {};
+    (M.cucina || []).forEach(function(c){ (cucinaByFascia[c.sez] = cucinaByFascia[c.sez] || []).push(c); });
+    var fasciaOrder = ['Pomeriggio · 16–19','Aperitivo & Taglieri · 19–22:30','Cena & Spettacolo · Sala VIP · 20:30','Dopocena · 23:30–03:00','I Dolci'];
 
-  // bottiglie
-  botOrder.forEach(function(s){ if(botBySez[s]) html += sez('b-'+s.replace(/[^a-z]/gi,''), s, botBySez[s]); });
+    var botBySez = {};
+    (M.bottiglie || []).forEach(function(c){ (botBySez[c.sez] = botBySez[c.sez] || []).push(c); });
 
-  // cucina per fascia
-  fasciaOrder.forEach(function(f){
-    if(cucinaByFascia[f]) html += sez('c-'+f.replace(/[^a-z0-9]/gi,''), f, cucinaByFascia[f]);
-  });
-  // eventuali fasce residue
-  Object.keys(cucinaByFascia).forEach(function(f){ if(fasciaOrder.indexOf(f)<0) html += sez('c-'+f.replace(/[^a-z0-9]/gi,''), f, cucinaByFascia[f]); });
+    html += sez('signature', t.signature, M.signature, t.signature_d);
+    html += sez('classici', t.classici, M.classici, t.classici_d);
+    html += sez('spritz', t.spritz, M.spritz, t.spritz_d);
+    html += sez('gintonic', t.gintonic, M.gintonic, t.gintonic_d);
+    html += sez('stuzzicheria', t.stuzzicheria, M.stuzzicheria, t.stuzzicheria_d);
 
-  // fuori carta
-  if(M.fuori_carta && M.fuori_carta.length){
-    html += '<div class="menu-sez" id="fuori" data-filtro="fuori"><h2>Fuori carta · su richiesta</h2><p class="sez-desc">Altri classici disponibili su richiesta, se gli ingredienti sono in casa.</p>' + M.fuori_carta.map(riga).join('') + '</div>';
+    // Champagne e Vini (con prezzi al calice e/o in bottiglia)
+    html += special(M.champagne, 'b-champagne', l);
+    html += special(M.vini, 'b-vini', l);
+
+    // Birre, analcolici e caffè
+    if(botBySez['Birre & 0%']) html += sez('b-birre-0', t.birre, botBySez['Birre & 0%']);
+    if(botBySez['Caffè & Dopocena']) html += sez('b-caffe-dopocena', t.caffe, botBySez['Caffè & Dopocena']);
+
+    // cucina per fascia
+    fasciaOrder.forEach(function(f){
+      if(cucinaByFascia[f]) html += sez('c-' + slug(f), t.fasce[f] || f, cucinaByFascia[f]);
+    });
+    Object.keys(cucinaByFascia).forEach(function(f){
+      if(fasciaOrder.indexOf(f) < 0) html += sez('c-' + slug(f), f, cucinaByFascia[f]);
+    });
+
+    // fuori carta
+    if(M.fuori_carta && M.fuori_carta.length){
+      html += '<div class="menu-sez" id="fuori" data-filtro="fuori"><h2>' + t.fuori + '</h2><p class="sez-desc">' + t.fuori_d + '</p>' + M.fuori_carta.map(function(c){ return riga(c, l); }).join('') + '</div>';
+    }
+    return {html: html, t: t};
   }
 
-  // filtri
-  var filtri = [
-    ['tutto','Tutto'],
-    ['signature','Signature'],
-    ['classici','Classici 1920'],
-    ['spritz','Spritz'],
-    ['gintonic','Gin & Tonic'],
-    ['bottiglie','Bollicine & Vini'],
-    ['cucina','Cucina'],
-    ['fuori','Fuori carta']
-  ];
-  var navHtml = filtri.map(function(f){
-    return '<a href="#" data-f="'+f[0]+'" class="'+(f[0]==='tutto'?'on':'')+'">'+f[1]+'</a>';
-  }).join('');
+  function navFiltri(t, fAttivo){
+    var filtri = [
+      ['tutto', t.filtri.tutto],
+      ['signature', t.filtri.signature],
+      ['classici', t.filtri.classici],
+      ['spritz', t.filtri.spritz],
+      ['gintonic', t.filtri.gintonic],
+      ['bottiglie', t.filtri.bottiglie],
+      ['cucina', t.filtri.cucina],
+      ['fuori', t.filtri.fuori]
+    ];
+    return filtri.map(function(f){
+      return '<a href="#" data-f="' + f[0] + '"' + (f[0] === fAttivo ? ' class="on"' : '') + '>' + f[1] + '</a>';
+    }).join('');
+  }
 
-  document.getElementById('filtri').innerHTML = navHtml;
-  document.getElementById('menu-full').innerHTML = html;
+  function applicaFiltro(f, scroll){
+    document.querySelectorAll('.menu-sez').forEach(function(s){
+      var id = s.getAttribute('data-filtro');
+      var show;
+      if(f === 'tutto') show = true;
+      else if(f === 'bottiglie') show = id.indexOf('b-') === 0;
+      else if(f === 'cucina') show = id.indexOf('c-') === 0;
+      else show = (id === f);
+      s.style.display = show ? '' : 'none';
+    });
+    if(scroll) window.scrollTo({top: 0});
+  }
 
-  // logica filtri
-  var sezioni = document.querySelectorAll('.menu-sez');
-  var botIds = ['b-'+'champagne-bollicine','b-vini-al-calice','b-birre-0','b-caff-dopocena'];
-  var cucIds = [];
-  fasciaOrder.concat(['Cucina']).forEach(function(f){ cucIds.push('c-'+f.replace(/[^a-z0-9]/gi,''),'c-'+f.replace(/[^a-z0-9]/gi,'')); });
-  document.querySelectorAll('#filtri a').forEach(function(a){
-    a.addEventListener('click', function(e){
-      e.preventDefault();
-      document.querySelectorAll('#filtri a').forEach(function(x){x.classList.remove('on');});
-      a.classList.add('on');
-      var f = a.getAttribute('data-f');
-      sezioni.forEach(function(s){
-        var id = s.getAttribute('data-filtro');
-        var show;
-        if(f==='tutto') show = true;
-        else if(f==='bottiglie') show = id.startsWith('b-');
-        else if(f==='cucina') show = id.startsWith('c-');
-        else show = (id === f);
-        s.style.display = show ? '' : 'none';
+  function render(keepFilter){
+    var out = build();
+    var filtriBox = document.getElementById('filtri');
+    var fullBox = document.getElementById('menu-full');
+    if(!filtriBox || !fullBox) return;
+    filtriBox.innerHTML = navFiltri(out.t, filtroAttivo);
+    fullBox.innerHTML = out.html;
+    filtriBox.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        filtroAttivo = a.getAttribute('data-f') || 'tutto';
+        filtriBox.querySelectorAll('a').forEach(function(x){ x.classList.toggle('on', x === a); });
+        applicaFiltro(filtroAttivo, true);
       });
-      window.scrollTo({top:0});
     });
+    if(filtroAttivo !== 'tutto' && keepFilter !== false) applicaFiltro(filtroAttivo, false);
+  }
+
+  document.addEventListener('gh-langchange', function(){
+    currentLang = lang();
+    render(true);
   });
+
+  render(false);
 
   // burger
   var burger = document.querySelector('.burger');

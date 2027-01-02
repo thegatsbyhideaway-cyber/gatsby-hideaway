@@ -230,6 +230,8 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
   white-space:nowrap;letter-spacing:.06em;border:1px solid rgba(201,162,75,.4);
   padding:4px 11px;background:rgba(201,162,75,.05);flex:none;
 }
+.menu-riga .prezzi{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.menu-riga .prezzi .prezzo{font-size:17px;padding:4px 10px}
 .menu-riga .dots{flex:0 0 0;display:none}
 @media(max-width:640px){
   .menu-riga{gap:14px;padding:14px 2px;align-items:flex-start}
@@ -238,6 +240,8 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
   .menu-riga .nome{font-size:20px}
   .menu-riga .desc{font-size:16.5px}
   .menu-riga .prezzo{font-size:15.5px;padding:3px 7px;margin-top:1px}
+  .menu-riga .prezzi{gap:6px;margin-top:8px}
+  .menu-riga .prezzi .prezzo{font-size:14.5px;padding:3px 8px;margin-top:0}
 }
 
 /* ---------- promo Venetian 1920 ---------- */

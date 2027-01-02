@@ -99,12 +99,28 @@ window.I18N = {
     [].forEach.call(document.querySelectorAll('.lang-switch button'), function(b){
       b.classList.toggle('on', b.getAttribute('data-lang') === l);
     });
+    try { document.dispatchEvent(new CustomEvent('gh-langchange', { detail: { lang: l } })); } catch(e){}
+  }
+  function setCons1(el, txt, l) {
+    var phrase = l === 'en' ? 'Privacy Policy' : 'Informativa sulla Privacy';
+    var i = txt.indexOf(phrase);
+    el.textContent = '';
+    if (i < 0) { el.textContent = txt; return; }
+    el.appendChild(document.createTextNode(txt.slice(0, i)));
+    var a = document.createElement('a');
+    a.href = 'privacy.html';
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = phrase;
+    el.appendChild(a);
+    el.appendChild(document.createTextNode(txt.slice(i + phrase.length)));
   }
   function apply(l) {
     var D = window.I18N || {};
     [].forEach.call(document.querySelectorAll('[data-i18n]'), function(el){
       var k = el.getAttribute('data-i18n');
       if (!D[k] || !D[k][l]) return;
+      if (k === 'cons.1') { setCons1(el, D[k][l], l); return; }
       /* se l'elemento contiene solo testo, sostituisci; altrimenti
          sostituisci solo il primo nodo di testo (per lasciare <small>) */
       if (el.children.length === 0) {
