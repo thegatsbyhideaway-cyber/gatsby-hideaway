@@ -184,6 +184,7 @@ section{padding:70px 0}
 .menu-sez{margin-bottom:58px}
 .menu-sez h2{font-family:var(--deco);font-weight:400;font-size:clamp(28px,3.4vw,40px);color:var(--oro-chiaro);letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid rgba(201,162,75,.38);line-height:1.2}
 .sez-desc{font-size:19px;color:var(--muto);font-style:italic;margin:0 0 18px}
+.piano{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);margin:0 0 16px;padding:9px 14px;border:1px solid rgba(201,162,75,.5);display:inline-block;background:rgba(201,162,75,.07);line-height:1.5;max-width:100%}
 .sub-sez{font-family:var(--deco);font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);margin:30px 0 12px;font-weight:400}
 
 /* ---------- barra pulsanti fissa (sempre visibile, mobile + desktop) ---------- */

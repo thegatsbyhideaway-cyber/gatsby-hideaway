@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=6">
+<link rel="stylesheet" href="home.css?v=7">
 </head>
 <body>
 
@@ -101,6 +101,14 @@
         'Dopocena · 23:30–03:00': 'Dopocena · 23:30–03:00',
         'I Dolci': 'I Dolci'
       },
+      piano: {
+        stuzzicheria: 'Piano Superiore · Aperto a tutti',
+        'Pomeriggio · 16–19': 'Piano Superiore · Aperto a tutti',
+        'Aperitivo & Taglieri · 19–22:30': 'Piano Superiore · Aperto a tutti',
+        'Dopocena · 23:30–03:00': 'Piano Superiore · Aperto a tutti',
+        'I Dolci': 'Disponibile sia al Piano Superiore che in Sala VIP',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'Sala VIP (45 posti) & Privé Superior · I piatti della Carta Cena e «Il Percorso del Mese di Gatsby» sono serviti principalmente nella Sala VIP al piano inferiore (Ven–Dom dalle 20:30) e, in caso di tutto esaurito o nelle serate infrasettimanali, nei 14 posti riservati del Salotto Cena al Piano Superiore.'
+      },
       filtri: {tutto:'Tutto', signature:'Signature', classici:'Classici 1920', spritz:'Spritz', gintonic:'Gin & Tonic', bottiglie:'Bollicine & Vini', cucina:'Cucina', fuori:'Fuori carta'}
     },
     en: {
@@ -117,6 +125,14 @@
         'Cena & Spettacolo · Sala VIP · 20:30': 'VIP Room & Dinner · Fri–Sun 8:30 pm–12:30 am',
         'Dopocena · 23:30–03:00': 'After Dinner · 11:30 pm–3:00 am',
         'I Dolci': 'Desserts'
+      },
+      piano: {
+        stuzzicheria: 'Upper Floor · Open to all',
+        'Pomeriggio · 16–19': 'Upper Floor · Open to all',
+        'Aperitivo & Taglieri · 19–22:30': 'Upper Floor · Open to all',
+        'Dopocena · 23:30–03:00': 'Upper Floor · Open to all',
+        'I Dolci': 'Available on the Upper Floor and in the VIP Lounge',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'VIP Lounge (45 seats) & Upper-Floor Privé · Dinner Menu dishes and «Gatsby’s Monthly Tasting Journey» are served primarily in the lower-floor VIP Lounge (Fri–Sun from 8:30 PM) and, when sold out or on midweek nights, at the 14 reserved seats of the Upper-Floor Dining Salon.'
       },
       filtri: {tutto:'All', signature:'Signature', classici:'1920 Classics', spritz:'Spritz', gintonic:'Gin & Tonic', bottiglie:'Sparkling & Wine', cucina:'Kitchen', fuori:'Off-menu'}
     }
@@ -157,9 +173,10 @@
     var prezzo = (c.prezzo == null || c.prezzo === '') ? '' : '<span class="prezzo">€ ' + fmt(c.prezzo, l) + '</span>';
     return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span>' + prezzo + '</span>' + descHtml + '</span></div>';
   }
-  function sez(id, nome, items, descr){
+  function sez(id, nome, items, descr, piano){
     if(!items || !items.length) return '';
-    return '<div class="menu-sez" id="' + id + '" data-filtro="' + id + '"><h2>' + nome + '</h2>' + (descr ? '<p class="sez-desc">' + descr + '</p>' : '') + items.map(function(c){ return riga(c, currentLang); }).join('') + '</div>';
+    var pianoHtml = piano ? '<p class="piano">' + piano + '</p>' : '';
+    return '<div class="menu-sez" id="' + id + '" data-filtro="' + id + '"><h2>' + nome + '</h2>' + pianoHtml + (descr ? '<p class="sez-desc">' + descr + '</p>' : '') + items.map(function(c){ return riga(c, currentLang); }).join('') + '</div>';
   }
   function special(sec, id, l){
     if(!sec || !sec.gruppi || !sec.gruppi.length) return '';
@@ -191,7 +208,7 @@
     html += sez('classici', t.classici, M.classici, t.classici_d);
     html += sez('spritz', t.spritz, M.spritz, t.spritz_d);
     html += sez('gintonic', t.gintonic, M.gintonic, t.gintonic_d);
-    html += sez('stuzzicheria', t.stuzzicheria, M.stuzzicheria, t.stuzzicheria_d);
+    html += sez('stuzzicheria', t.stuzzicheria, M.stuzzicheria, t.stuzzicheria_d, t.piano.stuzzicheria);
 
     // Champagne e Vini (con prezzi al calice e/o in bottiglia)
     html += special(M.champagne, 'b-champagne', l);
@@ -203,7 +220,7 @@
 
     // cucina per fascia
     fasciaOrder.forEach(function(f){
-      if(cucinaByFascia[f]) html += sez('c-' + slug(f), t.fasce[f] || f, cucinaByFascia[f]);
+      if(cucinaByFascia[f]) html += sez('c-' + slug(f), t.fasce[f] || f, cucinaByFascia[f], '', t.piano[f]);
     });
     Object.keys(cucinaByFascia).forEach(function(f){
       if(fasciaOrder.indexOf(f) < 0) html += sez('c-' + slug(f), f, cucinaByFascia[f]);
