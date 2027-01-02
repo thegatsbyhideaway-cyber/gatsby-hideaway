@@ -79,7 +79,7 @@
   <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
 </nav>
 
-<script src="menu.js?v=9"></script>
+<script src="menu.js?v=10"></script>
 <script src="config.js?v=5"></script>
 <script src="lingua.js?v=4"></script>
 <script>
@@ -95,9 +95,9 @@
       fuori: 'Fuori carta · su richiesta', fuori_d: 'Altri classici disponibili su richiesta, se gli ingredienti sono in casa.',
       birre: 'Birre & 0%', caffe: 'Caffè & Dopocena',
       fasce: {
-        'Pomeriggio · 16–19': 'Pomeriggio · 16–19',
-        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Taglieri · 19–22:30',
-        'Cena & Spettacolo · Sala VIP · 20:30': 'Cena & Spettacolo · Sala VIP · 20:30',
+        'Pomeriggio · 16–19': 'Pomeriggio · 16:00–19:00',
+        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Taglieri · 19:00–22:30',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'Sala VIP & Cena · Ven–Dom 20:30–00:30',
         'Dopocena · 23:30–03:00': 'Dopocena · 23:30–03:00',
         'I Dolci': 'I Dolci'
       },
@@ -112,10 +112,10 @@
       fuori: 'Off-menu · on request', fuori_d: 'Other classics available on request, when the ingredients are in stock.',
       birre: 'Beers & 0% ABV', caffe: 'Coffee & After-Dinner',
       fasce: {
-        'Pomeriggio · 16–19': 'Afternoon · 4–7 pm',
-        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Boards · 7–10:30 pm',
-        'Cena & Spettacolo · Sala VIP · 20:30': 'Dinner & Show · VIP Room · 8:30 pm',
-        'Dopocena · 23:30–03:00': 'After Dinner · 11:30 pm–3 am',
+        'Pomeriggio · 16–19': 'Afternoon · 4:00–7:00 pm',
+        'Aperitivo & Taglieri · 19–22:30': 'Aperitivo & Boards · 7:00–10:30 pm',
+        'Cena & Spettacolo · Sala VIP · 20:30': 'VIP Room & Dinner · Fri–Sun 8:30 pm–12:30 am',
+        'Dopocena · 23:30–03:00': 'After Dinner · 11:30 pm–3:00 am',
         'I Dolci': 'Desserts'
       },
       filtri: {tutto:'All', signature:'Signature', classici:'1920 Classics', spritz:'Spritz', gintonic:'Gin & Tonic', bottiglie:'Sparkling & Wine', cucina:'Kitchen', fuori:'Off-menu'}
@@ -149,6 +149,10 @@
     var descHtml = desc ? '<span class="desc">' + desc + '</span>' : '';
     if(c.calice || c.bottiglia){
       return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span></span>' + descHtml + prezzi(c, l) + '</span></div>';
+    }
+    if(c.prezzo2){
+      var chips = '<span class="prezzi"><span class="prezzo">€ ' + fmt(c.prezzo, l) + ' ' + (l === 'en' ? 'per person' : 'a persona') + '</span><span class="prezzo">€ ' + fmt(c.prezzo2, l) + ' ' + (l === 'en' ? 'for 2' : 'per 2') + '</span></span>';
+      return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span></span>' + descHtml + chips + '</span></div>';
     }
     var prezzo = (c.prezzo == null || c.prezzo === '') ? '' : '<span class="prezzo">€ ' + fmt(c.prezzo, l) + '</span>';
     return '<div class="menu-riga">' + foto + '<span class="menu-testo"><span class="menu-testa"><span class="nome">' + nome + '</span>' + prezzo + '</span>' + descHtml + '</span></div>';

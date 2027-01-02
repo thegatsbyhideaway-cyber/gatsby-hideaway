@@ -325,27 +325,27 @@ window.MENU = {
   {
    "nome": "Mandorle tostate al sale affumicato e olive",
    "prezzo": "4,00",
-   "desc": ""
+   "desc": "Mandorle siciliane tostate al sale affumicato accompagnate da olive verdi denocciolate."
   },
   {
    "nome": "Mini-tramezzini assortiti della casa",
    "prezzo": "4,50",
-   "desc": ""
+   "desc": "Tris di soffice pane al latte farcito secondo la tradizione veneta."
   },
   {
    "nome": "Patate rustiche croccanti con maionese al tartufo",
    "prezzo": "5,00",
-   "desc": ""
+   "desc": "Spicchi di patate dorate con buccia servite calde con maionese al tartufo nero."
   },
   {
-   "nome": "Grissini stirati a mano con Crudo / Soppressa",
+   "nome": "Grissini stirati a mano con Crudo o Soppressa",
    "prezzo": "5,50",
-   "desc": ""
+   "desc": "Grissini artigianali avvolti in Prosciutto Crudo Veneto DOP o Soppressa Vicentina."
   },
   {
    "nome": "Polpettine dorate alle erbe",
    "prezzo": "6,00",
-   "desc": ""
+   "desc": "Polpettine croccanti di carne aromatizzate alle erbe fini con salsa della casa."
   }
  ],
  "cucina": [
@@ -353,77 +353,86 @@ window.MENU = {
    "sez": "Pomeriggio · 16–19",
    "nome": "Gatsby Afternoon Tea & Infusi",
    "prezzo": "7,00",
-   "desc": "Tè freddi o caldi aromatizzati, infusi e caffè speciali, accompagnati da crostoni gourmet o monoporzioni dolci.",
+   "desc": "Tè caldo o freddo aromatizzato, caffè speciale o infuso a scelta accompagnato da crostoni dolci o monoporzione di pasticceria. Promo dedicata agli universitari.",
+   "prezzo2": "12,00",
    "img": "img/carta/gatsby-afternoon-tea-infusi.jpg"
   },
   {
    "sez": "Pomeriggio · 16–19",
    "nome": "Il Segreto di Daisy",
-   "prezzo": "8,00",
-   "desc": "Box per 2 persone: 2 mini club-sandwich al pollo affumicato con maionese al tartufo, patatine rustiche o piccola pasticceria al cioccolato. Se sei solo, al banco ricevi la porzione singola.",
+   "prezzo": "8,50",
+   "desc": "Mini club-sandwich al pollo affumicato con maionese al tartufo, patatine rustiche dorate o piccola pasticceria al cioccolato.",
+   "prezzo2": "15,00",
    "img": "img/carta/il-segreto-di-daisy.jpg"
   },
   {
    "sez": "Pomeriggio · 16–19",
-   "nome": "Taglieri Smart & Cicchetti",
+   "nome": "Tagliere Smart & Cicchetti",
    "prezzo": "10,00",
-   "desc": "Box per 2 persone: alzata a due piani con polpettine di carne, crostini con baccalà mantecato e mini brioche salate con Soppressa Veneta DOP e Monte Veronese. Se sei solo, al banco ricevi la porzione singola.",
+   "desc": "Alzata d'epoca con polpettine della casa, crostini con baccalà mantecato e mini brioche salate con Soppressa Veneta e Monte Veronese DOP.",
+   "prezzo2": "18,00",
    "img": "img/carta/taglieri-smart-cicchetti.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
-   "nome": "Il Gran Plateau «West Egg»",
-   "prezzo": "40,00",
-   "desc": "Per 2 persone · Alzata in ottone a due piani con mini-tartare di manzo al coltello, vol-au-vent caldi con fonduta di Monte Veronese e tartufo, crocchette di risotto all'Amarone e brioche salata con Soppressa Veneta DOP.",
-   "img": "img/carta/il-gran-plateau-west-egg.jpg"
-  },
-  {
-   "sez": "Aperitivo & Taglieri · 19–22:30",
-   "nome": "Perle della Lessinia",
-   "prezzo": "26,00",
-   "desc": "Ostriche fresche servite su ghiaccio tritato con riduzione al gin botanico, accompagnate da un calice di Lessini Durello Metodo Classico, il «champagne» dei Monti Lessini.",
-   "img": "img/carta/perle-della-lessinia.jpg"
+   "nome": "Club Sandwich Classico «1922»",
+   "prezzo": "12,00",
+   "desc": "Tre strati di pane dorato con pollo grigliato, bacon croccante, uova, insalata, pomodoro e salsa della casa, servito con patatine rustiche."
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Mini-Bun & Slider Gourmet",
    "prezzo": "14,00",
-   "desc": "Piccoli panini brioche caldi da assemblare al momento: pulled pork all'Amarone, oppure salmone affumicato con burrata e lime.",
+   "desc": "Tris di panini brioche caldi farciti al momento: pulled pork sfumato all'Amarone oppure salmone affumicato con burrata pugliese e lime.",
    "img": "img/carta/mini-bun-slider-gourmet.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
-   "nome": "Tagliere misto",
+   "nome": "Perle della Lessinia",
+   "prezzo": "26,00",
+   "desc": "Selezione di ostriche fresche su ghiaccio tritato con riduzione al gin botanico, servite con un calice di Lessini Durello DOC.",
+   "img": "img/carta/perle-della-lessinia.jpg"
+  },
+  {
+   "sez": "Aperitivo & Taglieri · 19–22:30",
+   "nome": "Il Gran Plateau «West Egg»",
+   "prezzo": "40,00",
+   "desc": "Alzata in ottone a due piani per condividere: mini-tartare di manzo, vol-au-vent con fonduta di Monte Veronese e tartufo, crocchette di risotto all'Amarone e brioche con Soppressa Veneta.",
+   "img": "img/carta/il-gran-plateau-west-egg.jpg"
+  },
+  {
+   "sez": "Aperitivo & Taglieri · 19–22:30",
+   "nome": "Tagliere Degustazione (per 1)",
    "prezzo": "14,00",
-   "desc": "Per 1 persona · Salumi e formaggi con sottaceti, frutta secca, pane e grissini.",
+   "desc": "Selezione di salumi veneti e formaggi Monte Veronese DOP con miele artigianale e confetture.",
    "img": "img/carta/tagliere-misto.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
-   "nome": "Tagliere Gran Degustazione",
+   "nome": "Tagliere Gran Degustazione (per 2)",
    "prezzo": "26,00",
-   "desc": "Per 2 persone · Salumi e formaggi disposti a ventaglio con miele millefiori, confettura di fichi e noci.",
+   "desc": "Salumi DOP, formaggi della Lessinia in diverse stagionature, giardiniera della casa, miele e confetture.",
    "img": "img/carta/tagliere-gran-degustazione.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
-   "nome": "Tagliere Imperiale al Tartufo",
+   "nome": "Tagliere Imperiale «Gatsby» (per 3–4)",
    "prezzo": "38,00",
-   "desc": "Per 3-4 persone · Il grande tagliere con salumi e formaggi selezionati, miele al tartufo, frutta secca e sottaceti.",
+   "desc": "Ricca selezione di salumi e formaggi affinati, frutta secca, giardiniera artigianale, pane tostato e miele al tartufo.",
    "img": "img/carta/tagliere-imperiale-al-tartufo.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Percorso del Mese di Gatsby",
    "prezzo": "60,00",
-   "desc": "Menu degustazione di 4 portate (Antipasto, Risotto, Secondo e Dolce + calice di benvenuto) che cambia ogni mese seguendo le stagioni. La proposta del mese è consultabile sul sito o tramite QR code al tavolo.",
+   "desc": "Menu degustazione stagionale di 4 portate ideato dallo Chef, rinnovato ogni mese per celebrare le eccellenze del territorio. Bevande escluse.",
    "img": "img/carta/il-percorso-del-mese-di-gatsby.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Sigaro d'Avana",
    "prezzo": "18,00",
-   "desc": "Cialda al cacao e sesamo nero a forma di sigaro, farcita con spuma di baccalà mantecato, con «cenere» di olive nere e fumo sotto campana.",
+   "desc": "Cialda croccante al cacao e sesamo nero farcita con spuma di baccalà mantecato, «cenere» di olive nere e affumicatura al tavolo sotto campana.",
    "img": "img/carta/il-sigaro-d-avana.jpg"
   },
   {
@@ -437,78 +446,78 @@ window.MENU = {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Oro Rosso di Verona",
    "prezzo": "18,00",
-   "desc": "Carnaroli mantecato all'Amarone con riduzione al midollo e scaglie di Monte Veronese stravecchio 36 mesi.",
+   "desc": "Riso Carnaroli mantecato all'Amarone della Valpolicella DOCG con riduzione al midollo e scaglie di Monte Veronese stravecchio 36 mesi.",
    "img": "img/carta/oro-rosso-di-verona.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Guancia all'Amarone",
    "prezzo": "32,00",
-   "desc": "Guancia di manzo brasata 12 ore nell'Amarone, servita su purè di patate al burro affumicato.",
+   "desc": "Guancia di manzo brasata lentamente 12 ore nell'Amarone, servita su purè vellutato al burro affumicato.",
    "img": "img/carta/guancia-all-amarone.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "Il Grande Gatsby",
    "prezzo": "50,00",
-   "desc": "Filetto alla Rossini: medaglione di filetto su crostino dorato, scaloppa di foie gras e salsa al Madera e tartufo.",
+   "desc": "Medaglione di filetto di manzo su crostino dorato, scaloppa di foie gras scottata e salsa al Madera e tartufo nero.",
    "img": "img/carta/il-grande-gatsby.jpg"
   },
   {
    "sez": "Cena & Spettacolo · Sala VIP · 20:30",
    "nome": "La Valigetta del Contrabbandiere",
    "prezzo": "120,00",
-   "desc": "Valigetta vintage al tavolo: ostriche, tartare di manzo, caviale con blinis e panna acida.",
+   "desc": "Valigetta vintage servita al tavolo con ostriche fresche, tartare di manzo battuta al coltello, caviale, blinis caldi e panna acida.",
    "img": "img/carta/la-valigetta-del-contrabbandiere.jpg"
-  },
-  {
-   "sez": "Dopocena · 23:30–03:00",
-   "nome": "Toast «Charleston»",
-   "prezzo": "9,00",
-   "desc": "Pane brioche imburrato con prosciutto cotto affumicato alla brace, Monte Veronese fuso e crema al tartufo nero, tagliato a bastoncini.",
-   "img": "img/carta/toast-charleston.jpg"
   },
   {
    "sez": "Dopocena · 23:30–03:00",
    "nome": "Croque-Monsieur «Montmartre»",
    "prezzo": "9,00",
-   "desc": "Toast francese gratinato con besciamella al formaggio e noce moscata.",
+   "desc": "Toast francese dorato e gratinato con prosciutto cotto, besciamella vellutata al formaggio e profumo di noce moscata.",
    "img": "img/carta/croque-monsieur-montmartre.jpg"
+  },
+  {
+   "sez": "Dopocena · 23:30–03:00",
+   "nome": "Toast «Charleston»",
+   "prezzo": "9,00",
+   "desc": "Pane brioche imburrato e tostato con prosciutto cotto affumicato alla brace, Monte Veronese fuso e crema al tartufo nero, servito a bastoncini.",
+   "img": "img/carta/toast-charleston.jpg"
   },
   {
    "sez": "Dopocena · 23:30–03:00",
    "nome": "Selezione «Mezzanotte»",
    "prezzo": "12,00",
-   "desc": "Zero cottura, si monta in trenta secondi: scaglie di Parmigiano e Monte Veronese stravecchio 36 mesi, cioccolato fondente 80% spezzato a mano, noci pecan caramellate e miele al tartufo.",
+   "desc": "Scaglie di Parmigiano Reggiano e Monte Veronese stravecchio 36 mesi, cioccolato fondente 80% spezzato a mano, noci pecan caramellate e miele al tartufo.",
    "img": "img/carta/selezione-mezzanotte.jpg"
-  },
-  {
-   "sez": "I Dolci",
-   "nome": "L'Ultima Fiamma",
-   "prezzo": "12,00",
-   "desc": "Sfera di cioccolato fondente 70% con foglia d'oro, fusa al tavolo con salsa calda al whisky torbato e caramello salato, cuore di gelato alla vaniglia.",
-   "img": "img/carta/l-ultima-fiamma.jpg"
-  },
-  {
-   "sez": "I Dolci",
-   "nome": "Il Lingotto d'Oro",
-   "prezzo": "10,00",
-   "desc": "Gold bullion. Lingotto di cremoso al cioccolato gianduia e nocciole su base croccante al sale, ricoperto da una sfoglia dorata: il richiamo ai lingotti di Fort Knox.",
-   "img": "img/carta/il-lingotto-d-oro.jpg"
-  },
-  {
-   "sez": "I Dolci",
-   "nome": "La Pera Ubriaca",
-   "prezzo": "11,00",
-   "desc": "Pera abate cotta nell'Amarone con cannella e chiodi di garofano, servita su crema al mascarpone e crumble al cacao.",
-   "img": "img/carta/la-pera-ubriaca.jpg"
   },
   {
    "sez": "I Dolci",
    "nome": "Tiramisù «Il Clandestino»",
    "prezzo": "9,00",
-   "desc": "Nascosto in una tazza da tè in porcellana anni Venti, come gli alcolici clandestini del Proibizionismo: crema al mascarpone e savoiardi inzuppati al caffè espresso e liquore al caffè.",
+   "desc": "Servito in tazza da tè in porcellana anni Venti come i drink proibiti dell'epoca: crema al mascarpone e savoiardi inzuppati al caffè espresso e liquore al caffè.",
    "img": "img/carta/tiramisu-il-clandestino.jpg"
+  },
+  {
+   "sez": "I Dolci",
+   "nome": "Il Lingotto d'Oro",
+   "prezzo": "10,00",
+   "desc": "Lingotto cremoso al cioccolato gianduia e nocciole su base croccante al fiore di sale, rivestito in foglia d'oro edibile.",
+   "img": "img/carta/il-lingotto-d-oro.jpg"
+  },
+  {
+   "sez": "I Dolci",
+   "nome": "L'Ultima Fiamma",
+   "prezzo": "12,00",
+   "desc": "Sfera di cioccolato fondente 70% con foglia d'oro e cuore cremoso alla vaniglia Bourbon, fusa al tavolo con salsa calda al whisky torbato e caramello salato.",
+   "img": "img/carta/l-ultima-fiamma.jpg"
+  },
+  {
+   "sez": "I Dolci",
+   "nome": "La Pera Ubriaca",
+   "prezzo": "11,00",
+   "desc": "Pera Abate cotta nell'Amarone con cannella e chiodi di garofano, servita su crema soffice al mascarpone e crumble al cacao.",
+   "img": "img/carta/la-pera-ubriaca.jpg"
   }
  ],
  "champagne": {
@@ -677,87 +686,92 @@ window.MENU = {
   {
    "sez": "Birre & 0%",
    "nome": "Speakeasy Prohibition Ale",
-   "prezzo": "8,00"
+   "prezzo": "8,00",
+   "desc": "Birra artigianale ambrata ispirata alle ricette clandestine degli anni Venti, intensa e luppolata."
   },
   {
    "sez": "Birre & 0%",
    "nome": "American Lager · Brooklyn",
-   "prezzo": "7,00"
+   "prezzo": "7,00",
+   "desc": "Lager americana fresca, dorata e bilanciata, dal finale pulito e dissetante."
   },
   {
    "sez": "Birre & 0%",
    "nome": "Pilsner · Menabrea",
-   "prezzo": "6,00"
-  },
-  {
-   "sez": "Birre & 0%",
-   "nome": "Cream Ale o Vienna Lager",
-   "prezzo": "7,00"
-  },
-  {
-   "sez": "Birre & 0%",
-   "nome": "Near Beer 1920 · analcolica",
-   "prezzo": "5,00"
-  },
-  {
-   "sez": "Birre & 0%",
-   "nome": "Vanilla Soda",
    "prezzo": "6,00",
-   "img": "img/carta/vanilla-soda.jpg"
+   "desc": "Pilsner italiana storica dal gusto fine, floreale e leggermente luppolato."
   },
   {
    "sez": "Birre & 0%",
-   "nome": "Limonata alla Lavanda",
-   "prezzo": "6,00",
-   "img": "img/carta/limonata-alla-lavanda.jpg"
+   "nome": "Cream Ale / Vienna Lager",
+   "prezzo": "7,00",
+   "desc": "Birra morbida e maltata dai riflessi ramati, ispirata alla tradizione pre-Proibizionismo."
   },
   {
    "sez": "Birre & 0%",
-   "nome": "Tè alla Pesca",
-   "prezzo": "6,00",
-   "img": "img/carta/te-alla-pesca.jpg"
+   "nome": "Near Beer 1920 (Analcolica 0,0%)",
+   "prezzo": "5,00",
+   "desc": "La birra «legale» dell'epoca del Proibizionismo: tutto il carattere del malto senza alcol."
   },
   {
    "sez": "Birre & 0%",
    "nome": "Mocktail «The Gatsby»",
    "prezzo": "8,00",
-   "img": "img/carta/mocktail-the-gatsby.jpg"
+   "desc": "Analcolico d'autore con agrumi freschi, fiori di sambuco, zenzero e top frizzante."
+  },
+  {
+   "sez": "Birre & 0%",
+   "nome": "Vanilla Soda",
+   "prezzo": "6,00",
+   "desc": "Soda artigianale profumata alla bacca di vaniglia Bourbon e scorza di limone."
+  },
+  {
+   "sez": "Birre & 0%",
+   "nome": "Limonata alla Lavanda",
+   "prezzo": "6,00",
+   "desc": "Spremuta di limoni freschi, infuso naturale ai fiori di lavanda e acqua frizzante."
   },
   {
    "sez": "Caffè & Dopocena",
-   "nome": "Caffè espresso",
-   "prezzo": "2,50"
+   "nome": "Caffè Espresso",
+   "prezzo": "2,50",
+   "desc": "Miscela 100% Arabica selezionata, servita al banco o al tavolo."
   },
   {
    "sez": "Caffè & Dopocena",
    "nome": "Irish Coffee",
-   "prezzo": "9,00"
+   "prezzo": "9,00",
+   "desc": "Caffè espresso caldo, Irish Whiskey, zucchero di canna e crema di latte leggermente montata."
   },
   {
    "sez": "Caffè & Dopocena",
-   "nome": "Amaro",
-   "prezzo": "5,00"
+   "nome": "Amaro della Tradizione",
+   "prezzo": "5,00",
+   "desc": "Selezione di amari alle erbe italiani serviti lisci o con ghiaccio."
   },
   {
    "sez": "Caffè & Dopocena",
    "nome": "Fernet-Branca",
-   "prezzo": "6,00"
+   "prezzo": "6,00",
+   "desc": "L'amaro iconico degli anni Venti, intenso, balsamico e digestivo."
   },
   {
    "sez": "Caffè & Dopocena",
    "nome": "Grappa di Amarone",
-   "prezzo": "7,00"
+   "prezzo": "7,00",
+   "desc": "Grappa veneta morbida e avvolgente distillata dalle vinacce dell'Amarone della Valpolicella."
   },
   {
    "sez": "Caffè & Dopocena",
-   "nome": "Whisky e rum lisci",
-   "prezzo": "8,00"
+   "nome": "Whisky & Rum Lisci",
+   "prezzo": "9,00",
+   "desc": "Selezione di Bourbon, Scotch Whisky e Rum invecchiati serviti in tumbler con ghiaccio cristallino."
   }
  ],
  "fuori_carta": [
   {
    "nome": "Americano",
-   "prezzo": "8,00",
+   "prezzo": "9,00",
    "desc": ""
   },
   {
@@ -767,17 +781,12 @@ window.MENU = {
   },
   {
    "nome": "Bellini",
-   "prezzo": "9,00",
-   "desc": ""
+   "prezzo": "10,00",
+   "desc": "Prosecco Valdobbiadene DOCG & pesca bianca"
   },
   {
    "nome": "Bloody Mary",
    "prezzo": "9,00",
-   "desc": ""
-  },
-  {
-   "nome": "Campari Spritz",
-   "prezzo": "7,00",
    "desc": ""
   },
   {
@@ -791,35 +800,9 @@ window.MENU = {
    "desc": ""
   },
   {
-   "nome": "Espresso Tonic",
-   "prezzo": "7,00",
-   "desc": ""
-  },
-  {
-   "nome": "Garibaldi (Soffice all'Arancia)",
-   "prezzo": "8,00",
-   "desc": ""
-  },
-  {
-   "nome": "Gin Tonic",
-   "prezzo": "8,00",
-   "desc": ""
-  },
-  {
-   "nome": "Hugo Spritz",
-   "prezzo": "8,00",
-   "desc": ""
-  },
-  {
-   "nome": "Limonata alla Lavanda",
-   "prezzo": "6,00",
-   "desc": "",
-   "img": "img/carta/limonata-alla-lavanda.jpg"
-  },
-  {
-   "nome": "Long Island Iced Tea",
-   "prezzo": "10,00",
-   "desc": ""
+   "nome": "Garibaldi",
+   "prezzo": "9,00",
+   "desc": "Bitter & spremuta d'arancia soffice"
   },
   {
    "nome": "Margarita",
@@ -828,14 +811,8 @@ window.MENU = {
   },
   {
    "nome": "Mimosa",
-   "prezzo": "8,00",
-   "desc": ""
-  },
-  {
-   "nome": "Mocktail «The Gatsby»",
-   "prezzo": "7,00",
-   "desc": "",
-   "img": "img/carta/mocktail-the-gatsby.jpg"
+   "prezzo": "9,00",
+   "desc": "Prosecco Valdobbiadene DOCG & spremuta d'arancia"
   },
   {
    "nome": "Mojito",
@@ -853,7 +830,7 @@ window.MENU = {
    "desc": ""
   },
   {
-   "nome": "Paper Plane (Modern Classic)",
+   "nome": "Paper Plane",
    "prezzo": "10,00",
    "desc": ""
   },
@@ -863,65 +840,13 @@ window.MENU = {
    "desc": ""
   },
   {
-   "nome": "Pornstar Martini",
-   "prezzo": "10,00",
-   "desc": ""
-  },
-  {
-   "nome": "Sex on the Beach",
-   "prezzo": "9,00",
-   "desc": ""
-  },
-  {
-   "nome": "Shirley Temple",
-   "prezzo": "6,00",
-   "desc": ""
-  },
-  {
    "nome": "Smoked Old Fashioned",
    "prezzo": "12,00",
-   "desc": ""
-  },
-  {
-   "nome": "Spritz",
-   "prezzo": "7,00",
-   "desc": ""
+   "desc": "affumicato al tavolo"
   },
   {
    "nome": "Spritz al Rosmarino e Pompelmo",
-   "prezzo": "8,00",
-   "desc": ""
-  },
-  {
-   "nome": "Spritz analcolico",
-   "prezzo": "6,00",
-   "desc": ""
-  },
-  {
-   "nome": "Tropical Sunset",
-   "prezzo": "7,00",
-   "desc": ""
-  },
-  {
-   "nome": "Tè alla Pesca",
-   "prezzo": "6,00",
-   "desc": "",
-   "img": "img/carta/te-alla-pesca.jpg"
-  },
-  {
-   "nome": "Vanilla Soda",
-   "prezzo": "6,00",
-   "desc": "",
-   "img": "img/carta/vanilla-soda.jpg"
-  },
-  {
-   "nome": "Virgin Gin Tonic",
-   "prezzo": "7,00",
-   "desc": ""
-  },
-  {
-   "nome": "Virgin Mojito",
-   "prezzo": "7,00",
+   "prezzo": "9,00",
    "desc": ""
   }
  ]
