@@ -2,116 +2,116 @@ window.MENU = {
  "signature": [
   {
    "nome": "The Gatsby Fizz",
-   "prezzo": 10,
-   "desc": "Frizzante e luminoso: il gin secco incontra il limone fresco e l'acqua frizzante in un equilibrio che evoca le feste di Jay Gatsby. Un sorso elegante per aprire la serata.",
+   "prezzo": 11,
+   "desc": "Frizzante e luminoso: gin dry, succo di limone fresco, un soffio di fiori di sambuco e top di bollicine. Un sorso elegante per aprire le feste di Jay Gatsby.",
    "img": "img/carta/the-gatsby-fizz.jpg"
   },
   {
    "nome": "Bee's Knees",
    "prezzo": 10,
-   "desc": "«Bee's Knees» era il modo di dire degli anni Venti per qualcosa di eccezionale. Il gin, la dolcezza del miele e l'acidità del limone si fondono in un equilibrio sorprendente, omaggio a un'epoca d'oro.",
+   "desc": "«Bee's Knees» era lo slang anni Venti per ciò che è eccezionale: gin artigianale, miele millefiori dei Lessini e limone fresco in un equilibrio dorato.",
    "img": "img/carta/bee-s-knees.jpg"
   },
   {
    "nome": "Gin Rickey",
-   "prezzo": 9,
-   "desc": "Un favorito del Proibizionismo: gin, acidità di lime e freschezza di soda per un cocktail leggero e raffinato. Nato prima del divieto, divenne il brindisi dei locali clandestini.",
+   "prezzo": 10,
+   "desc": "Un favorito del Proibizionismo: gin secco, acidità di lime spremuto al momento e soda cristallina per un brindisi agile e dissetante.",
    "img": "img/carta/gin-rickey.jpg"
   },
   {
    "nome": "The Jazz Age Sour",
-   "prezzo": 10,
-   "desc": "Un tributo all'era del jazz: il calore e la profondità del bourbon si ammorbidiscono con la schiuma dell'albume e la freschezza del limone. Un sorso che porta dritti nelle sale da ballo degli anni Venti.",
+   "prezzo": 11,
+   "desc": "Il calore e la profondità del bourbon whiskey si ammorbidiscono con una vellutata schiuma d'albume e limone fresco. Direttamente dalle sale da ballo del 1922.",
    "img": "img/carta/the-jazz-age-sour.jpg"
   },
   {
    "nome": "The Flapper",
-   "prezzo": 11,
-   "desc": "Vivace ed elegante come le donne che hanno definito gli anni Venti: champagne frizzante, liquore alla pesca e un tocco di limone. Il brindisi per celebrare l'emancipazione e la gioia di vivere.",
+   "prezzo": 13,
+   "desc": "Vivace ed elegante come le protagoniste dei ruggenti anni Venti: Champagne Brut, liquore alla pesca bianca e un tocco di limone.",
    "img": "img/carta/the-flapper.jpg"
   },
   {
    "nome": "Velvet Crush",
-   "prezzo": 10,
-   "desc": "La morbidezza della vodka e la dolcezza del liquore alla ciliegia incontrano il contrasto fresco del lime. Un drink lussuoso e sensuale, pensato per una notte di mistero e seduzione.",
+   "prezzo": 11,
+   "desc": "La morbidezza della vodka premium e la dolcezza del liquore alla ciliegia marasca incontrano il contrasto fresco del lime. Sensuale e avvolgente.",
    "img": "img/carta/velvet-crush.jpg"
   },
   {
    "nome": "The Prohibition Punch",
-   "prezzo": 10,
-   "desc": "Un omaggio ai locali che prosperavano di nascosto: rum scuro, agrumi freschi e un tocco di angostura per un cocktail ricco e aromatico, fatto per la convivialità.",
+   "prezzo": 11,
+   "desc": "Omaggio ai locali clandestini: rum scuro invecchiato, spremuta d'agrumi freschi, spezie dolci e gocce di Angostura per un sorso ricco e aromatico.",
    "img": "img/carta/the-prohibition-punch.jpg"
   },
   {
    "nome": "The Charleston Cooler",
-   "prezzo": 9,
-   "desc": "Ispirato alla danza che ha definito un decennio: rum bianco, la vivacità del ginger ale, lime e menta. La spensieratezza dell'epoca in un sorso lungo e rinfrescante.",
+   "prezzo": 10,
+   "desc": "Ispirato alla danza che ha definito un decennio: rum bianco, lime fresco, foglie di menta e la vivacità speziata del ginger ale.",
    "img": "img/carta/the-charleston-cooler.jpg"
   },
   {
    "nome": "The Gatsby Martini",
-   "prezzo": 10,
-   "desc": "Il simbolo della raffinatezza: gin e vermouth, semplici e incredibilmente sofisticati, in omaggio all'aristocrazia dei ruggenti anni Venti. Pochi gesti, un equilibrio perfetto.",
+   "prezzo": 11,
+   "desc": "Il simbolo assoluto della raffinatezza: gin dry e vermouth extra dry serviti ghiacciati in coppa, con scorza di limone o oliva verde.",
    "img": "img/carta/the-gatsby-martini.jpg"
   },
   {
    "nome": "Ritz Royale",
-   "prezzo": 11,
-   "desc": "Sontuoso e brillante come le hall dei grandi hotel: champagne, pesca e una nota di granatina per un brindisi indimenticabile, da servire con una fettina di pesca.",
+   "prezzo": 13,
+   "desc": "Sontuoso come le hall dei grandi hotel parigini: Champagne Brut, nettare di pesca e una goccia di granatina artigianale.",
    "img": "img/carta/ritz-royale.jpg"
   },
   {
    "nome": "The Fitzgerald",
-   "prezzo": 10,
-   "desc": "Un omaggio a F. Scott Fitzgerald, l'autore del Grande Gatsby: gin, vermouth e amaro per un cocktail complesso e raffinato, con una sottile scorza d'arancia.",
+   "prezzo": 11,
+   "desc": "Omaggio all'autore del Grande Gatsby: gin dry, succo di limone fresco, sciroppo di zucchero e note speziate di Angostura bitters con scorza d'arancia.",
    "img": "img/carta/the-fitzgerald.jpg"
   },
   {
    "nome": "The Speakeasy",
-   "prezzo": 11,
-   "desc": "Bourbon deciso, dolcezza d'acero e il profumo discreto dell'acqua di rose: l'equilibrio segreto dei bar dove il Proibizionismo era solo un gioco.",
+   "prezzo": 12,
+   "desc": "Bourbon deciso, dolcezza calda di sciroppo d'acero e il profumo misterioso dell'acqua di rose: il segreto meglio custodito dietro la porta.",
    "img": "img/carta/the-speakeasy.jpg"
   },
   {
    "nome": "Midnight Blue",
-   "prezzo": 10,
-   "desc": "Il blu brillante del curaçao incontra la freschezza del limone. Un cocktail misterioso e sofisticato, che ricorda le notti stellate e i balli eleganti.",
+   "prezzo": 11,
+   "desc": "Vodka cristallina, il blu intenso del curaçao e la freschezza del limone: un drink misterioso che ricorda le notti stellate di West Egg.",
    "img": "img/carta/midnight-blue.jpg"
   },
   {
    "nome": "Clover Club",
-   "prezzo": 9,
-   "desc": "",
+   "prezzo": 11,
+   "desc": "Grande protagonista dei salotti pre-Proibizionismo: gin dry, sciroppo artigianale ai lamponi, succo di limone fresco e una nuvola setosa d'albume.",
    "img": "img/carta/clover-club.jpg"
   },
   {
    "nome": "The Silent Whisper",
-   "prezzo": 10,
-   "desc": "Misterioso e intrigante come un segreto sussurrato: rum scuro, lime e menta in un mix dolce e pungente, per chi cerca storie di segreti e leggende passate.",
+   "prezzo": 11,
+   "desc": "Intrigante come un segreto sussurrato: rum scuro speziato, lime, menta fresca, zenzero e un tocco di Angostura.",
    "img": "img/carta/the-silent-whisper.jpg"
   },
   {
    "nome": "Cherry Old Fashioned",
-   "prezzo": 11,
-   "desc": "L'anima audace del vecchio continente incontra il nuovo mondo: bourbon ricco, vermouth rosso e ciliegia, con un finale speziato. Servito come un classico, con carattere.",
+   "prezzo": 12,
+   "desc": "Bourbon ricco, vermouth rosso italiano, ciliegia al maraschino e bitter aromatici: un grande classico reinterpretato con carattere.",
    "img": "img/carta/cherry-old-fashioned.jpg"
   },
   {
    "nome": "The Bootlegger Cooler",
-   "prezzo": 9,
-   "desc": "Fresco e sofisticato: gin e lime, la nota verde della menta e una spruzzata di soda. Il drink del contrabbandiere, agile e dissetante.",
+   "prezzo": 10,
+   "desc": "Il drink del contrabbandiere: gin aromatico, lime fresco, menta pestata e top di soda. Agile, erbaceo e rinfrescante.",
    "img": "img/carta/the-bootlegger-cooler.jpg"
   },
   {
    "nome": "The Rum Runner",
-   "prezzo": 10,
-   "desc": "Rum scuro e zucchero di canna per la potenza; ananas e lime per la freschezza. Un mix ricco e deciso, con un finale di angostura, servito con ghiaccio tritato.",
+   "prezzo": 11,
+   "desc": "Rum scuro e zucchero di canna grezzo per la struttura, ananas fresco e lime per l'equilibrio, chiuso da gocce di Angostura su ghiaccio tritato.",
    "img": "img/carta/the-rum-runner.jpg"
   },
   {
    "nome": "The Silk Stocking",
-   "prezzo": 10,
-   "desc": "Elegante e affilato: vodka e triple sec si incontrano con il cranberry, mentre il lime aggiunge acidità. Un cocktail da bicchiere da martini, per un'eleganza disinvolta.",
+   "prezzo": 11,
+   "desc": "Elegante e affilato: vodka, triple sec, succo di mirtillo rosso (cranberry) e lime fresco servito in coppa Martini.",
    "img": "img/carta/the-silk-stocking.jpg"
   }
  ],
@@ -271,54 +271,54 @@ window.MENU = {
   {
    "nome": "The Venetian 1920",
    "prezzo": "8,50",
-   "desc": "Il vero spritz storico degli anni Venti · Select, Prosecco Valdobbiadene DOCG, soda, oliva verde",
+   "desc": "Il vero spritz storico degli anni Venti · Select (Venezia 1920), Prosecco Valdobbiadene DOCG, soda, oliva verde",
    "img": "img/spritz/spritz-venetian.jpg"
   },
   {
    "nome": "Gatsby Gold Spritz",
    "prezzo": "10,00",
-   "desc": "Luminoso, floreale, raffinato · sambuco, bergamotto, Prosecco DOCG, soda",
+   "desc": "Luminoso, floreale, raffinato · Liquore ai fiori di sambuco, bergamotto, Prosecco Valdobbiadene DOCG, soda",
    "img": "img/spritz/spritz-gold.jpg"
   },
   {
    "nome": "The Prohibition Spritz",
    "prezzo": "10,00",
-   "desc": "Secco, erbaceo, adulto · bitter artigianale, rabarbaro, arancia bruciata",
+   "desc": "Secco, erbaceo, adulto · Bitter artigianale, infuso al rabarbaro, Prosecco Valdobbiadene DOCG, soda, arancia bruciata",
    "img": "img/spritz/spritz-prohibition.jpg"
   },
   {
-   "nome": "Champagne Royale Spritz",
+   "nome": "Champagne Royale",
    "prezzo": "14,00",
-   "desc": "Il brindisi delle grandi occasioni · Champagne Brut, crème de cassis",
+   "desc": "Il brindisi delle grandi occasioni · Champagne Brut, Crème de Cassis di Digione",
    "img": "img/spritz/spritz-champagne.jpg"
   },
   {
    "nome": "I Classici · Aperol Spritz & Hugo",
    "prezzo": "8,00",
-   "desc": "Il classico senza esitazioni · Prosecco Valdobbiadene DOCG",
+   "desc": "Il classico senza esitazioni · Aperol (o fiori di sambuco e menta), Prosecco Valdobbiadene DOCG, soda",
    "img": "img/spritz/spritz-classici.jpg"
   }
  ],
  "gintonic": [
   {
-   "nome": "London Dry & Fever-Tree Indian",
+   "nome": "The West Egg Dry",
    "prezzo": "11,00",
-   "desc": "Il classico essenziale · lime"
+   "desc": "Il classico secco · London Dry, tonica Indian classica, scorza di limone fresco e bacche di ginepro"
   },
   {
-   "nome": "Gin Botanico & Tonica Mediterranea",
+   "nome": "The Mediterranean Bootlegger",
    "prezzo": "12,00",
-   "desc": "Erbe e rosmarino"
+   "desc": "Erbaceo e mediterraneo · gin mediterraneo, tonica mediterranea, rametto di rosmarino fresco, oliva taggiasca o salvia"
   },
   {
-   "nome": "Gin Agrumato & Pompelmo Rosa",
-   "prezzo": "12,00",
-   "desc": "Fresco e agrumato"
+   "nome": "Daisy’s Botanical",
+   "prezzo": "13,00",
+   "desc": "Floreale e agrumato · gin floreale, tonica al sambuco o al pompelmo rosa, petali di rosa o cetriolo"
   },
   {
-   "nome": "Gin Riserva & Tonica Premium",
+   "nome": "The 1922 Reserve",
    "prezzo": "14,00",
-   "desc": "Per i palati esigenti"
+   "desc": "Speziato da meditazione · gin affinato in botte, tonica neutra secca, scorza d’arancia essiccata, stecca di cannella o pepe rosa"
   }
  ],
  "stuzzicheria": [
@@ -367,49 +367,49 @@ window.MENU = {
    "sez": "Pomeriggio · 16–19",
    "nome": "Taglieri Smart & Cicchetti",
    "prezzo": 10,
-   "desc": "Box per 2 persone: alzata a due piani con polpettine di carne, crostini con baccalà mantecato e mini brioche salate con Soppressa Veneta e Monte Veronese. Se sei solo, al banco ricevi la porzione singola.",
+   "desc": "Box per 2 persone: alzata a due piani con polpettine di carne, crostini con baccalà mantecato e mini brioche salate con Soppressa Veneta DOP e Monte Veronese. Se sei solo, al banco ricevi la porzione singola.",
    "img": "img/carta/taglieri-smart-cicchetti.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Il Gran Plateau «West Egg»",
    "prezzo": 40,
-   "desc": "Alzata in ottone a due piani: mini-tartare di manzo, vol-au-vent con fonduta di Monte Veronese e tartufo, crocchette di risotto all'Amarone e brioche con Soppressa Veneta.",
+   "desc": "Per 2 persone · Alzata in ottone a due piani con mini-tartare di manzo al coltello, vol-au-vent caldi con fonduta di Monte Veronese e tartufo, crocchette di risotto all'Amarone e brioche salata con Soppressa Veneta DOP.",
    "img": "img/carta/il-gran-plateau-west-egg.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Perle della Lessinia",
    "prezzo": 26,
-   "desc": "Ostriche fresche su ghiaccio tritato con riduzione al gin botanico, accompagnate da un calice di Lessini Durello.",
+   "desc": "Ostriche fresche servite su ghiaccio tritato con riduzione al gin botanico, accompagnate da un calice di Lessini Durello Metodo Classico, il «champagne» dei Monti Lessini.",
    "img": "img/carta/perle-della-lessinia.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Mini-Bun & Slider Gourmet",
    "prezzo": 14,
-   "desc": "Panini brioche caldi da assemblare al momento: pulled pork all'Amarone oppure salmone affumicato con burrata e lime.",
+   "desc": "Piccoli panini brioche caldi da assemblare al momento: pulled pork all'Amarone, oppure salmone affumicato con burrata e lime.",
    "img": "img/carta/mini-bun-slider-gourmet.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere misto",
    "prezzo": 14,
-   "desc": "Regola d'oro: grammature fisse per persona e mai due elementi dello stesso colore vicini.",
+   "desc": "Per 1 persona · Salumi e formaggi con sottaceti, frutta secca, pane e grissini.",
    "img": "img/carta/tagliere-misto.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere Gran Degustazione",
    "prezzo": 26,
-   "desc": "Salumi e formaggi disposti a ventaglio, con miele e confettura. Si prepara in 8 minuti.",
+   "desc": "Per 2 persone · Salumi e formaggi disposti a ventaglio con miele millefiori, confettura di fichi e noci.",
    "img": "img/carta/tagliere-gran-degustazione.jpg"
   },
   {
    "sez": "Aperitivo & Taglieri · 19–22:30",
    "nome": "Tagliere Imperiale al Tartufo",
    "prezzo": 38,
-   "desc": "Tagliere grande per 3-4 persone: selezione di salumi e formaggi pregiati, miele al tartufo nero, grissini e sottaceti.",
+   "desc": "Per 3-4 persone · Il grande tagliere con salumi e formaggi selezionati, miele al tartufo, frutta secca e sottaceti.",
    "img": "img/carta/tagliere-imperiale-al-tartufo.jpg"
   },
   {
