@@ -185,9 +185,9 @@ section{padding:70px 0}
 .menu-sez h2{font-family:var(--deco);font-weight:400;font-size:clamp(28px,3.4vw,40px);color:var(--oro-chiaro);letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid rgba(201,162,75,.38);line-height:1.2}
 .sez-desc{font-size:19px;color:var(--muto);font-style:italic;margin:0 0 18px}
 .piano{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);margin:0 0 16px;padding:9px 14px;border:1px solid rgba(201,162,75,.5);display:inline-block;background:rgba(201,162,75,.07);line-height:1.5;max-width:100%}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:20px}
-.gallery img{width:100%;height:230px;object-fit:cover;border:1px solid rgba(201,162,75,.4);border-radius:8px;display:block;background:#0b0f0c}
-@media(max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:150px}}
+.gallery{columns:3 230px;column-gap:14px;margin-top:20px}
+.gallery img{width:100%;height:auto;display:block;margin-bottom:14px;border:1px solid rgba(201,162,75,.4);border-radius:8px;background:#0b0f0c;break-inside:avoid}
+@media(max-width:560px){.gallery{columns:2 140px}}
 .sub-sez{font-family:var(--deco);font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);margin:30px 0 12px;font-weight:400}
 
 /* ---------- barra pulsanti fissa (sempre visibile, mobile + desktop) ---------- */
