@@ -105,6 +105,7 @@ window.I18N = {
   'key.selfie.t': { it:'Selfie Social & Cartolina AI · Sconto 10%', en:'Social Selfie & AI Postcard · 10% off' },
   'key.selfie.d': { it:'Posta il tuo scatto taggando @thegatsbyhideaway, compila il form e ottieni il 10% di sconto (valido tutto l\'anno, non cumulabile con la Fiche 5%). Dopo 5 visite, ricevi la stampa grande incorniciata della tua cartolina anni \'20.', en:'Snap a photo inside the venue or get your 1920s AI postcard, tag @thegatsbyhideaway on Instagram, and register online to receive 10% off (valid all year round; cannot be combined with the 5% token). After 5 visits, receive a large framed print of your 1920s postcard.' },
   'key.nota': { it:'I due sconti non sono cumulabili sullo stesso conto.', en:'The two discounts cannot be combined on the same bill.' },
+  'key.galleria': { it:'Dentro il Rifugio', en:'Inside the Hideaway' },
 };
 
 (function(){
