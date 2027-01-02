@@ -8,8 +8,8 @@
 <meta name="description" content="The Gatsby Hideaway: speakeasy lounge anni Venti a Verona. Cocktail d'autore, cucina, piano bar e spettacoli jazz dal vivo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=5">
 <meta property="og:image" content="img/loghi/emblema.png">
 </head>
 <body>
@@ -92,6 +92,23 @@
   <p class="lead">I Signature della casa, i Classici del Proibizionismo e la cucina del Gatsby: il menu completo è nella pagina <a href="menu.html">La Carta</a>. Qui i preferiti.</p>
   <div id="menu-preview"></div>
   <p style="text-align:center;margin-top:28px"><a class="btn line" href="menu.html">Vedi tutta la carta →</a></p>
+</section>
+
+<!-- ===== PROMO VENETIAN 1920 ===== -->
+<section id="venetian" class="wrap" style="padding-top:20px">
+  <div class="promo-venetian">
+    <div class="promo-foto">
+      <img src="img/spritz/venetian-1920-quattro.jpg" alt="The Venetian 1920: la famiglia degli Spritz di Gatsby" loading="lazy">
+    </div>
+    <div class="promo-txt">
+      <p class="over" data-i18n="venetian.over">Il rito veneziano</p>
+      <h2 class="title" data-i18n="venetian.title">The Venetian 1920</h2>
+      <p data-i18n="venetian.p">Quattro spritz d'autore per il rito dell'aperitivo, ogni giorno dalle 16:00 alle 20:30. La famiglia degli Spritz di Gatsby, dal più dorato al più audace.</p>
+      <div class="hero-acts">
+        <a class="btn solid" href="menu.html#spritz" data-i18n="venetian.btn">Scopri gli Spritz →</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ===== ORARI ===== -->
@@ -180,10 +197,18 @@
   <div class="rule"></div>
   <div class="privacy-txt">
     <p><b>Chi tratta i dati.</b> The Gatsby Hideaway, Vicolo Gatto, Verona. Per qualsiasi richiesta: <a data-email href="#">thegatsbyhideaway@gmail.com</a>.</p>
-    <p><b>Quali dati raccogliamo.</b> Quelli che ci scrivi nei moduli e nelle prenotazioni: nome, contatti e testo della richiesta.</p>
+    <p><b>Quali dati raccogliamo.</b> Quelli che ci scrivi nei moduli e nelle prenotazioni: nome, contatti e testo della richiesta. Nei moduli con consensi registriamo anche data, ora e lo stato di ciascuna spunta (sì/no).</p>
     <p><b>Perché li trattiamo.</b> Per rispondere alle richieste, gestire le prenotazioni e le iscrizioni agli eventi.</p>
     <p><b>Cookie.</b> Questo sito non usa cookie di profilazione.</p>
     <p><b>I tuoi diritti.</b> Puoi chiedere accesso, rettifica e cancellazione dei dati scrivendo all'indirizzo sopra.</p>
+
+    <h3 id="informativa-riprese">Informativa estesa · riprese foto, video e audio</h3>
+    <p><b>Area sottoposta a riprese.</b> All'ingresso e sulle scale del locale è esposto il cartello «Area sottoposta a riprese foto e video». Durante le serate, gli eventi e i live nella Sala VIP vengono effettuate riprese foto, video e audio della sala e del pubblico.</p>
+    <p><b>Finalità.</b> Le immagini possono essere utilizzate per la pubblicazione e diffusione sui canali social ufficiali (es. Instagram, YouTube), sul sito web e sul materiale promozionale del locale, oltre che per le trasmissioni interne tra i piani e le cartoline ricordo AI, nel pieno rispetto del decoro e della reputazione personale.</p>
+    <p><b>Consensi separati e liberatorie facoltative.</b> Nei moduli di iscrizione e candidatura il consenso al trattamento dei dati per la gestione del servizio è obbligatorio (Casella 1). La liberatoria per foto, video e riprese (Casella 2) e il consenso a comunicazioni promozionali (Casella 3) sono sempre facoltativi: puoi iscriverti o candidarti spuntando soltanto la Casella 1. La liberatoria si basa sugli artt. 10 c.c. e 96-97 L. 633/1941. Nei moduli in cui la foto è parte del servizio richiesto (es. cartolina ricordo AI al telo verde) indicheremo chiaramente se l'immagine verrà solo inviata a te o anche pubblicata sui social.</p>
+    <p><b>Riprese di gruppo.</b> Per riprendere la sala nel suo complesso senza primi piani isolati e riconoscibili senza consenso, il cartello all'ingresso e sulle scale informa della presenza di riprese e rimanda a questa informativa.</p>
+    <p><b>Conservazione della prova.</b> I moduli del sito registrano data, ora e lo stato (true/false) di ciascuna spunta; Netlify Forms conserva inoltre data, ora e indirizzo IP dell'invio. Puoi esercitare i tuoi diritti scrivendo a <a data-email href="#">thegatsbyhideaway@gmail.com</a>.</p>
+    <p><b>Cartello da stampare.</b> <a href="cartello-riprese-1920.pdf" download>Scarica il cartello A4 «Area sottoposta a riprese foto e video» (PDF)</a> da esporre all'ingresso e sulle scale.</p>
   </div>
 </section>
 
@@ -195,9 +220,9 @@
   <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
 </nav>
 
-<script src="menu.js?v=3"></script>
+<script src="menu.js?v=4"></script>
 <script src="config.js?v=5"></script>
-<script src="lingua.js?v=2"></script>
+<script src="lingua.js?v=3"></script>
 <script>
 (function(){
   /* galleria ospiti: usa le foto del locale; aggiungi/sostituisci qui */
@@ -224,7 +249,8 @@
   if(prev){
     function riga(c){
       var foto = c.img ? '<img class="menu-foto" src="'+c.img+'" alt="'+c.nome+'" loading="lazy">' : '<span class="menu-foto vuota"></span>';
-      return '<div class="menu-riga">'+foto+'<span class="nome">'+c.nome+'</span><span class="prezzo">€ '+c.prezzo+'</span></div>';
+      var desc = c.desc ? '<span class="desc">'+c.desc+'</span>' : '';
+      return '<div class="menu-riga">'+foto+'<span class="menu-testo"><span class="menu-testa"><span class="nome">'+c.nome+'</span><span class="prezzo">€ '+c.prezzo+'</span></span>'+desc+'</span></div>';
     }
     var sig = (M.signature||[]).filter(function(c){return c.img;}).slice(0,6);
     var spritz = (M.spritz||[]).slice(0,4);

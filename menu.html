@@ -8,8 +8,8 @@
 <meta name="description" content="La carta del The Gatsby Hideaway: signature, classici, spritz d'autore, gin tonic, bollicine, vini, birre e cucina.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=5">
 </head>
 <body>
 
@@ -79,9 +79,9 @@
   <a href="come-trovarci.html" class="fab"><span>📍</span><small>Mappa</small></a>
 </nav>
 
-<script src="menu.js?v=3"></script>
+<script src="menu.js?v=4"></script>
 <script src="config.js?v=5"></script>
-<script src="lingua.js?v=2"></script>
+<script src="lingua.js?v=3"></script>
 <script>
 (function(){
   var M = window.MENU || {};
@@ -90,7 +90,7 @@
     var prezzo = (c.prezzo==null||c.prezzo==='') ? '' : '<span class="prezzo">€ '+c.prezzo+'</span>';
     var desc = c.desc ? '<span class="desc">'+c.desc+'</span>' : '';
     var foto = c.img ? '<img class="menu-foto" src="'+c.img+'" alt="'+c.nome+'" loading="lazy">' : '<span class="menu-foto vuota"></span>';
-    return '<div class="menu-riga">'+foto+'<span class="nome">'+c.nome+desc+'</span><span class="dots"></span>'+prezzo+'</div>';
+    return '<div class="menu-riga">'+foto+'<span class="menu-testo"><span class="menu-testa"><span class="nome">'+c.nome+'</span>'+prezzo+'</span>'+desc+'</span></div>';
   }
   function sez(id, nome, items, descr){
     if(!items || !items.length) return '';

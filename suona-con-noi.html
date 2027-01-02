@@ -8,8 +8,8 @@
 <meta name="description" content="Vuoi suonare o esibirti al The Gatsby Hideaway? Casting aperto per musicisti, cantautori e performer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=5">
 </head>
 <body>
 
@@ -92,6 +92,83 @@
   </div>
 </section>
 
+<!-- ===== MODULO CANDIDATURA ===== -->
+<section class="wrap" id="candidati" style="padding-top:20px;padding-bottom:40px">
+  <div class="mese-box" style="max-width:780px">
+    <p class="mese-nome" data-i18n="cast.titolo">Candidati al casting</p>
+    <p class="mese-tema" data-i18n="cast.sotto">Compila il modulo: ti ricontattiamo su WhatsApp o email</p>
+
+    <form class="form-box" name="casting-artisti" method="POST" data-netlify="true" netlify-honeypot="campo-trappola">
+      <input type="hidden" name="form-name" value="casting-artisti">
+      <p style="display:none"><label>Non compilare <input name="campo-trappola"></label></p>
+      <input type="hidden" name="privacy_stato" value="true">
+      <input type="hidden" name="liberatoria_stato" value="false">
+      <input type="hidden" name="marketing_stato" value="false">
+      <input type="hidden" name="inviato_il" value="">
+      <input type="hidden" name="pagina" value="suona-con-noi">
+
+      <div class="campo-2">
+        <div class="campo">
+          <label for="cast-nome" data-i18n="cast.nome">Nome e cognome *</label>
+          <input type="text" id="cast-nome" name="nome" required autocomplete="name" placeholder="Il tuo nome">
+        </div>
+        <div class="campo">
+          <label for="cast-email" data-i18n="cast.email">Email *</label>
+          <input type="email" id="cast-email" name="email" required autocomplete="email" placeholder="nome@email.it">
+        </div>
+      </div>
+
+      <div class="campo-2">
+        <div class="campo">
+          <label for="cast-tel" data-i18n="cast.tel">Telefono / WhatsApp *</label>
+          <input type="tel" id="cast-tel" name="telefono" required autocomplete="tel" placeholder="+39 …">
+        </div>
+        <div class="campo">
+          <label for="cast-genere" data-i18n="cast.genere">Genere musicale e formazione *</label>
+          <input type="text" id="cast-genere" name="genere" required placeholder="Es. duo jazz, voce e pianoforte">
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="cast-video" data-i18n="cast.video">Link a video o profilo social (facoltativo)</label>
+        <input type="url" id="cast-video" name="video" placeholder="https://…">
+      </div>
+
+      <div class="campo">
+        <label for="cast-messaggio" data-i18n="cast.messaggio">Raccontaci di te (facoltativo)</label>
+        <textarea id="cast-messaggio" name="messaggio" placeholder="Disponibilità, esperienze, set proposto…"></textarea>
+      </div>
+
+      <div class="nota-riprese">
+        <b data-i18n="cons.artisti.nota">Tutti gli artisti selezionati saranno registrati e trasmessi sul nostro canale ufficiale e sui nostri social.</b>
+      </div>
+
+      <div class="consensi">
+        <p class="consenso-tit" data-i18n="cons.titolo">Consensi e liberatorie</p>
+        <p class="consenso-intro" data-i18n="cons.intro.artisti">Tutti gli artisti che si esibiscono al The Gatsby Hideaway vengono registrati e trasmessi sul nostro canale ufficiale e sui nostri social. La liberatoria foto/video è facoltativa e non è necessaria per candidarsi.</p>
+
+        <label class="consenso">
+          <input type="checkbox" id="cast-privacy" name="privacy" value="si" required>
+          <span class="testo"><span class="tag" data-i18n="cons.obbligatoria">Obbligatoria</span><span data-i18n="cons.1">Dichiaro di aver letto e compreso l’Informativa sulla Privacy e acconsento al trattamento dei miei dati personali per la gestione dell'iscrizione, dell'accesso e delle comunicazioni strettamente legate all'evento/prenotazione presso The Gatsby Hideaway.</span></span>
+        </label>
+
+        <label class="consenso">
+          <input type="checkbox" id="cast-foto" name="liberatoria_foto" value="si">
+          <span class="testo"><span class="tag opt" data-i18n="cons.facoltativa">Facoltativa</span><span data-i18n="cons.2">Autorizzo The Gatsby Hideaway, a titolo gratuito e ai sensi degli artt. 10 c.c. e 96-97 L. 633/1941, a effettuare e utilizzare fotografie e riprese audio/video che mi ritraggono all'interno del locale (inclusi gli scatti realizzati per la cartolina ricordo AI e le trasmissioni interne tra i piani), per la pubblicazione e diffusione sui canali social ufficiali (es. Instagram, YouTube), sul sito web e sul materiale promozionale del locale, nel pieno rispetto del decoro e della reputazione personale.</span></span>
+        </label>
+
+        <label class="consenso">
+          <input type="checkbox" id="cast-marketing" name="marketing" value="si">
+          <span class="testo"><span class="tag opt" data-i18n="cons.facoltativa">Facoltativa</span><span data-i18n="cons.3">Acconsento a ricevere comunicazioni promozionali, inviti agli eventi della Sala VIP, codici sconto (es. Sconto Social 10%) e aggiornamenti relativi alle iniziative di The Gatsby Hideaway via email o WhatsApp.</span></span>
+        </label>
+      </div>
+
+      <button class="btn solid btn-invia" type="submit" data-i18n="cast.invia">Invia la candidatura</button>
+      <div class="esito" id="cast-esito" role="status"></div>
+    </form>
+  </div>
+</section>
+
 <footer class="foot">
   <div class="wrap">
     <div>
@@ -120,7 +197,7 @@
 </nav>
 
 <script src="config.js?v=5"></script>
-<script src="lingua.js?v=2"></script>
+<script src="lingua.js?v=3"></script>
 <script>
 (function(){
   var burger = document.querySelector('.burger');
@@ -129,6 +206,62 @@
     burger.addEventListener('click', function(){
       var open = nav.classList.toggle('open');
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* ---- modulo candidatura artisti (Netlify Forms) ---- */
+  var form = document.querySelector('form[name="casting-artisti"]');
+  if(form){
+    var esito = document.getElementById('cast-esito');
+    var cbPrivacy = document.getElementById('cast-privacy');
+    var cbFoto = document.getElementById('cast-foto');
+    var cbMarketing = document.getElementById('cast-marketing');
+
+    function aggiornaStati(){
+      form.elements['privacy_stato'].value = cbPrivacy && cbPrivacy.checked ? 'true' : 'false';
+      form.elements['liberatoria_stato'].value = cbFoto && cbFoto.checked ? 'true' : 'false';
+      form.elements['marketing_stato'].value = cbMarketing && cbMarketing.checked ? 'true' : 'false';
+      form.elements['inviato_il'].value = new Date().toISOString();
+    }
+    [cbPrivacy, cbFoto, cbMarketing].forEach(function(cb){
+      if(cb) cb.addEventListener('change', aggiornaStati);
+    });
+    aggiornaStati();
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.reportValidity()) return;
+      aggiornaStati();
+
+      var btn = form.querySelector('button[type="submit"]');
+      var lang = 'it';
+      try { lang = localStorage.getItem('gh-lang') || 'it'; } catch(err){}
+      var msgInvio = lang === 'en' ? 'Sending…' : 'Invio in corso…';
+      var msgOk = lang === 'en' ? 'Thank you! We have received your application and will get back to you soon.' : 'Grazie! Abbiamo ricevuto la tua candidatura: ti ricontattiamo presto.';
+      var msgErr = lang === 'en' ? 'Sending failed. Please try again or message us on WhatsApp.' : 'Invio non riuscito. Riprova o scrivici su WhatsApp.';
+
+      if(btn) btn.disabled = true;
+      esito.className = 'esito';
+      esito.style.display = 'block';
+      esito.textContent = msgInvio;
+
+      var fd = new FormData(form);
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(fd).toString()
+      }).then(function(r){
+        if(!r.ok) throw new Error('HTTP ' + r.status);
+        esito.className = 'esito';
+        esito.textContent = msgOk;
+        form.reset();
+        aggiornaStati();
+      }).catch(function(){
+        esito.className = 'esito err';
+        esito.textContent = msgErr;
+      }).then(function(){
+        if(btn) btn.disabled = false;
+      });
     });
   }
 })();

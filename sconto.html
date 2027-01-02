@@ -8,23 +8,14 @@
 <meta name="description" content="Segui i nostri profili, pubblica una storia con il tag e ricevi il 10% di sconto. Registrati qui.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Poiret+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=5">
 <style>
-  .sconto-form{max-width:560px;margin:0 auto}
-  .campo{margin-bottom:16px}
-  .campo label{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin-bottom:6px}
-  .campo input,.campo textarea{width:100%;padding:12px 14px;font-family:var(--serif);font-size:16px;color:var(--testo);background:#0b0e0d;border:1px solid rgba(201,162,75,.35);border-radius:6px}
-  .campo input:focus,.campo textarea:focus{outline:none;border-color:var(--oro)}
-  .campo .hint{font-size:11.5px;color:var(--muto);margin-top:4px}
-  .campo input[type=file]{padding:10px;color:var(--muto);font-size:13px}
-  .codice-box{text-align:center;margin:24px 0;padding:22px;border:1px solid var(--oro);border-radius:8px;background:rgba(201,162,75,.06)}
-  .codice-box .lbl{font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muto)}
-  .codice-box .codice{font-family:var(--display);font-size:44px;letter-spacing:.18em;color:var(--oro-chiaro);margin:6px 0}
-  .codice-box .nota{font-size:12px;color:var(--muto)}
-  .btn-invia{width:100%;padding:16px;font-size:13px}
-  .esito{display:none;text-align:center;padding:18px;border:1px solid rgba(70,190,120,.5);border-radius:8px;margin-top:18px;color:#cdeecf}
-  .esito.err{border-color:rgba(220,90,90,.5);color:#f3caca}
+  .sconto-form{max-width:680px;margin:0 auto}
+  .codice-box{text-align:center;margin:24px 0;padding:24px;border:1px solid var(--oro);border-radius:8px;background:rgba(201,162,75,.06)}
+  .codice-box .lbl{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muto)}
+  .codice-box .codice{font-family:var(--display);font-size:48px;letter-spacing:.18em;color:var(--oro-chiaro);margin:8px 0}
+  .codice-box .nota{font-size:16px;color:var(--muto)}
 </style>
 </head>
 <body>
@@ -55,13 +46,13 @@
 
 <section style="padding:54px 22px 16px" class="wrap">
   <p class="over" style="text-align:center">Segui · Pubblica · Risparmia</p>
-  <h1 class="title" style="font-size:clamp(32px,5vw,50px)">Sconto Social 10%</h1>
+  <h1 class="title" style="font-size:clamp(34px,5vw,54px)">Sconto Social 10%</h1>
   <div class="rule"></div>
   <p class="lead">Segui i nostri profili, pubblica una storia con il tag <strong style="color:var(--oro-chiaro)">@thegatsbyhideaway</strong>, e ricevi il <strong style="color:var(--oro-chiaro)">10% di sconto</strong>. Puoi ripeterlo tutti i giorni.</p>
 </section>
 
 <section class="wrap" style="padding-top:10px">
-  <div class="ztl-grid" style="max-width:860px;margin:0 auto">
+  <div class="ztl-grid" style="max-width:900px;margin:0 auto">
     <div class="ztl-card"><b>1 · Segui</b><p>Segui il locale su Instagram o Facebook.</p></div>
     <div class="ztl-card"><b>2 · Pubblica</b><p>Pubblica una storia (o un post) con il tag e fai lo screenshot.</p></div>
     <div class="ztl-card"><b>3 · Registrati</b><p>Compila il modulo qui sotto e carica lo screenshot.</p></div>
@@ -70,24 +61,29 @@
 
 <!-- ===== MODULO ===== -->
 <section class="wrap" style="padding-top:30px;padding-bottom:40px">
-  <form class="sconto-form" name="sconto-social" method="POST" data-netlify="true" netlify-honeypot="campo-trappola">
+  <form class="sconto-form" name="sconto-social" method="POST" data-netlify="true" netlify-honeypot="campo-trappola" enctype="multipart/form-data">
     <input type="hidden" name="form-name" value="sconto-social">
     <p style="display:none"><label>Non compilare <input name="campo-trappola"></label></p>
+    <input type="hidden" name="privacy_stato" value="true">
+    <input type="hidden" name="liberatoria_stato" value="false">
+    <input type="hidden" name="marketing_stato" value="false">
+    <input type="hidden" name="inviato_il" value="">
+    <input type="hidden" name="pagina" value="sconto-social">
 
     <div class="campo">
       <label for="nome">Nome e cognome *</label>
-      <input type="text" id="nome" name="nome" required placeholder="Il tuo nome">
+      <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Il tuo nome">
     </div>
 
     <div class="campo">
       <label for="email">Email *</label>
-      <input type="email" id="email" name="email" required placeholder="nome@email.it">
+      <input type="email" id="email" name="email" required autocomplete="email" placeholder="nome@email.it">
       <div class="hint">Qui ricevi il codice sconto.</div>
     </div>
 
     <div class="campo">
       <label for="telefono">Telefono (facoltativo)</label>
-      <input type="tel" id="telefono" name="telefono" placeholder="+39 …">
+      <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+39 …">
       <div class="hint">Lo usiamo solo per mandarti offerte via WhatsApp. Puoi lasciarlo vuoto.</div>
     </div>
 
@@ -95,6 +91,26 @@
       <label for="screenshot">Screenshot della pubblicazione *</label>
       <input type="file" id="screenshot" name="screenshot" accept="image/*" required>
       <div class="hint">Carica lo screenshot della storia/post che hai pubblicato con il tag.</div>
+    </div>
+
+    <div class="consensi">
+      <p class="consenso-tit" data-i18n="cons.titolo">Consensi e liberatorie</p>
+      <p class="consenso-intro" data-i18n="cons.intro.sconto">La liberatoria foto/video è facoltativa e non è necessaria per ricevere il codice sconto.</p>
+
+      <label class="consenso">
+        <input type="checkbox" id="privacy" name="privacy" value="si" required>
+        <span class="testo"><span class="tag" data-i18n="cons.obbligatoria">Obbligatoria</span><span data-i18n="cons.1">Dichiaro di aver letto e compreso l’Informativa sulla Privacy e acconsento al trattamento dei miei dati personali per la gestione dell'iscrizione, dell'accesso e delle comunicazioni strettamente legate all'evento/prenotazione presso The Gatsby Hideaway.</span></span>
+      </label>
+
+      <label class="consenso">
+        <input type="checkbox" id="liberatoria-foto" name="liberatoria_foto" value="si">
+        <span class="testo"><span class="tag opt" data-i18n="cons.facoltativa">Facoltativa</span><span data-i18n="cons.2">Autorizzo The Gatsby Hideaway, a titolo gratuito e ai sensi degli artt. 10 c.c. e 96-97 L. 633/1941, a effettuare e utilizzare fotografie e riprese audio/video che mi ritraggono all'interno del locale (inclusi gli scatti realizzati per la cartolina ricordo AI e le trasmissioni interne tra i piani), per la pubblicazione e diffusione sui canali social ufficiali (es. Instagram, YouTube), sul sito web e sul materiale promozionale del locale, nel pieno rispetto del decoro e della reputazione personale.</span></span>
+      </label>
+
+      <label class="consenso">
+        <input type="checkbox" id="marketing" name="marketing" value="si">
+        <span class="testo"><span class="tag opt" data-i18n="cons.facoltativa">Facoltativa</span><span data-i18n="cons.3">Acconsento a ricevere comunicazioni promozionali, inviti agli eventi della Sala VIP, codici sconto (es. Sconto Social 10%) e aggiornamenti relativi alle iniziative di The Gatsby Hideaway via email o WhatsApp.</span></span>
+      </label>
     </div>
 
     <div class="codice-box" id="codice-box" style="display:none">
@@ -107,7 +123,7 @@
 
     <button class="btn solid btn-invia" type="submit">Genera il codice e invia</button>
 
-    <div class="esito" id="esito"></div>
+    <div class="esito" id="esito" role="status"></div>
   </form>
 </section>
 
@@ -126,7 +142,7 @@
       <p>Lun–Mar chiuso · Mer–Gio 16–02 · Ven–Sab 16–03 · Dom 16–24</p>
     </div>
   </div>
-  <p class="copy">© 2026 The Gatsby Hideaway · Bevi responsabilmente</p>
+  <p class="copy">© 2026 The Gatsby Hideaway · Bevi responsabilmente · <a href="index.html#privacy" style="color:inherit">Privacy</a></p>
 </footer>
 
 <!-- ===== BARRA PULSANTI FISSA ===== -->
@@ -155,6 +171,20 @@
   var hidden = document.getElementById('codice-hidden');
   var esito = document.getElementById('esito');
 
+  var cbPrivacy = document.getElementById('privacy');
+  var cbFoto = document.getElementById('liberatoria-foto');
+  var cbMarketing = document.getElementById('marketing');
+
+  function aggiornaStati(){
+    form.elements['privacy_stato'].value = cbPrivacy && cbPrivacy.checked ? 'true' : 'false';
+    form.elements['liberatoria_stato'].value = cbFoto && cbFoto.checked ? 'true' : 'false';
+    form.elements['marketing_stato'].value = cbMarketing && cbMarketing.checked ? 'true' : 'false';
+    form.elements['inviato_il'].value = new Date().toISOString();
+  }
+  [cbPrivacy, cbFoto, cbMarketing].forEach(function(cb){
+    if(cb) cb.addEventListener('change', aggiornaStati);
+  });
+
   /* genera il codice subito quando si compila */
   var codice = generaCodice();
   val.textContent = codice;
@@ -162,28 +192,33 @@
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    /* validazione rapida */
-    var nome = document.getElementById('nome').value.trim();
-    var email = document.getElementById('email').value.trim();
-    if(!nome || !email){
-      esito.className = 'esito err';
-      esito.style.display = 'block';
-      esito.textContent = 'Compila nome ed email per ricevere il codice.';
-      return;
-    }
+    /* validazione HTML5: campi obbligatori + Casella 1 privacy obbligatoria; Caselle 2 e 3 restano facoltative */
+    if(!form.reportValidity()) return;
+    aggiornaStati();
     box.style.display = 'block';
-    /* 1) invia il modulo a Netlify Forms (raccoglie dati + screenshot) */
+
+    /* 1) invia il modulo a Netlify Forms (raccoglie dati, screenshot, stati consensi e timestamp) */
     var fd = new FormData(form);
     fetch('/', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(fd).toString()
+      body: fd
     }).catch(function(){});
+
     /* 2) invia il codice via email tramite la funzione serverless */
+    var payload = {
+      nome: document.getElementById('nome').value.trim(),
+      email: document.getElementById('email').value.trim(),
+      telefono: document.getElementById('telefono').value.trim(),
+      codice: codice,
+      privacy_stato: form.elements['privacy_stato'].value,
+      liberatoria_stato: form.elements['liberatoria_stato'].value,
+      marketing_stato: form.elements['marketing_stato'].value,
+      inviato_il: form.elements['inviato_il'].value
+    };
     fetch('/.netlify/functions/sconto-codice', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ nome: nome, email: email, telefono: document.getElementById('telefono').value, codice: codice })
+      body: JSON.stringify(payload)
     }).then(function(r){ return r.json(); }).then(function(r){
       esito.className = 'esito';
       esito.style.display = 'block';

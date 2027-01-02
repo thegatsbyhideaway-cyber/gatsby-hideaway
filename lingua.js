@@ -46,6 +46,46 @@ window.I18N = {
   'ospiti.titolo': { it:'Gli ospiti del Gatsby', en:'The Gatsby guests' },
   'social.titolo': { it:'Restiamo in contatto', en:'Stay in touch' },
   'contatti.titolo': { it:'Contatti', en:'Contacts' },
+
+  /* ---- Venetian 1920 promo ---- */
+  'venetian.over': { it:'Il rito veneziano', en:'The Venetian ritual' },
+  'venetian.title': { it:'The Venetian 1920', en:'The Venetian 1920' },
+  'venetian.p': { it:'Quattro spritz d\'autore per il rito dell\'aperitivo, ogni giorno dalle 16:00 alle 20:30. La famiglia degli Spritz di Gatsby, dal più dorato al più audace.', en:'Four signature spritzes for the daily aperitivo ritual, every day from 4pm to 8:30pm. The Gatsby Spritz family, from the golden pour to the boldest.' },
+  'venetian.btn': { it:'Scopri gli Spritz →', en:'Discover the Spritzes →' },
+
+  /* ---- consensi / liberatorie (moduli) ---- */
+  'cons.titolo': { it:'Consensi e liberatorie', en:'Consents and releases' },
+  'cons.obbligatoria': { it:'Obbligatoria', en:'Required' },
+  'cons.facoltativa': { it:'Facoltativa', en:'Optional' },
+  'cons.intro.sconto': { it:'La liberatoria foto/video è facoltativa e non è necessaria per ricevere il codice sconto.', en:'The photo/video release is optional and is not required to receive your discount code.' },
+  'cons.intro.artisti': { it:'Tutti gli artisti che si esibiscono al The Gatsby Hideaway vengono registrati e trasmessi sul nostro canale ufficiale e sui nostri social. La liberatoria foto/video è facoltativa e non è necessaria per candidarsi.', en:'All artists performing at The Gatsby Hideaway are recorded and broadcast on our official channel and social media. The photo/video release is optional and is not required to apply.' },
+  'cons.1': {
+    it:'Dichiaro di aver letto e compreso l’Informativa sulla Privacy e acconsento al trattamento dei miei dati personali per la gestione dell\'iscrizione, dell\'accesso e delle comunicazioni strettamente legate all\'evento/prenotazione presso The Gatsby Hideaway.',
+    en:'I confirm that I have read and understood the Privacy Policy and consent to the processing of my personal data for managing my registration, access, and booking communications at The Gatsby Hideaway.'
+  },
+  'cons.2': {
+    it:'Autorizzo The Gatsby Hideaway, a titolo gratuito e ai sensi degli artt. 10 c.c. e 96-97 L. 633/1941, a effettuare e utilizzare fotografie e riprese audio/video che mi ritraggono all\'interno del locale (inclusi gli scatti realizzati per la cartolina ricordo AI e le trasmissioni interne tra i piani), per la pubblicazione e diffusione sui canali social ufficiali (es. Instagram, YouTube), sul sito web e sul materiale promozionale del locale, nel pieno rispetto del decoro e della reputazione personale.',
+    en:'I grant The Gatsby Hideaway free permission (pursuant to Italian Copyright Law L. 633/1941 and EU GDPR) to capture and use photographs and audio/video footage of me taken inside the venue (including AI souvenir postcards and live venue screens) for publication on official social media channels (Instagram, YouTube), the website, and promotional materials, strictly respecting my personal dignity and reputation.'
+  },
+  'cons.3': {
+    it:'Acconsento a ricevere comunicazioni promozionali, inviti agli eventi della Sala VIP, codici sconto (es. Sconto Social 10%) e aggiornamenti relativi alle iniziative di The Gatsby Hideaway via email o WhatsApp.',
+    en:'I consent to receive promotional offers, VIP Lounge event invitations, discount codes, and updates from The Gatsby Hideaway via email or WhatsApp.'
+  },
+  'cons.artisti.nota': { it:'Tutti gli artisti selezionati saranno registrati e trasmessi sul nostro canale ufficiale e sui nostri social.', en:'All selected artists will be recorded and broadcast on our official channel and social media.' },
+
+  /* ---- modulo casting artisti ---- */
+  'cast.titolo': { it:'Candidati al casting', en:'Apply for the casting' },
+  'cast.sotto': { it:'Compila il modulo: ti ricontattiamo su WhatsApp o email', en:'Fill in the form: we will get back to you on WhatsApp or email' },
+  'cast.nome': { it:'Nome e cognome *', en:'Full name *' },
+  'cast.email': { it:'Email *', en:'Email *' },
+  'cast.tel': { it:'Telefono / WhatsApp *', en:'Phone / WhatsApp *' },
+  'cast.genere': { it:'Genere musicale e formazione *', en:'Music genre and line-up *' },
+  'cast.video': { it:'Link a video o profilo social (facoltativo)', en:'Link to a video or social profile (optional)' },
+  'cast.messaggio': { it:'Raccontaci di te (facoltativo)', en:'Tell us about yourself (optional)' },
+  'cast.invia': { it:'Invia la candidatura', en:'Submit your application' },
+  'cast.ok': { it:'Grazie! Abbiamo ricevuto la tua candidatura: ti ricontattiamo presto.', en:'Thank you! We have received your application and will get back to you soon.' },
+  'cast.errore': { it:'Invio non riuscito. Riprova o scrivici su WhatsApp.', en:'Sending failed. Please try again or message us on WhatsApp.' },
+  'form.invio': { it:'Invio in corso…', en:'Sending…' },
 };
 
 (function(){
@@ -88,6 +128,7 @@ window.I18N = {
       });
     });
   }
+  window.GH_setLang = setLang;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ apply(lang()); buildSwitches(); });
   else { apply(lang()); buildSwitches(); }
 })();

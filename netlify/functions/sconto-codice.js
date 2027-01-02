@@ -49,6 +49,10 @@ exports.handler = async (event) => {
   const email = String(d.email || '').trim().slice(0, 160);
   const telefono = String(d.telefono || '').trim().slice(0, 40);
   const codice = String(d.codice || '').trim().toUpperCase();
+  const privacyStato = d.privacy_stato === 'true' || d.privacy_stato === true;
+  const liberatoriaStato = d.liberatoria_stato === 'true' || d.liberatoria_stato === true;
+  const marketingStato = d.marketing_stato === 'true' || d.marketing_stato === true;
+  const inviatoIl = String(d.inviato_il || new Date().toISOString()).slice(0, 40);
 
   if (!nome || !email) {
     return { statusCode: 400, headers: cors, body: JSON.stringify({ ok: false, errore: 'Servono nome ed email' }) };
@@ -77,8 +81,16 @@ exports.handler = async (event) => {
   if (loc) {
     try {
       await invia(loc, 'Nuova registrazione sconto social',
-        '<p><b>Nome:</b> ' + esc(nome) + '</p><p><b>Email:</b> ' + esc(email) + '</p><p><b>Telefono:</b> ' + esc(telefono || '-') + '</p><p><b>Codice:</b> ' + esc(codice) + '</p>',
-        'Nome: ' + nome + '\nEmail: ' + email + '\nTelefono: ' + (telefono || '-') + '\nCodice: ' + codice);
+        '<p><b>Nome:</b> ' + esc(nome) + '</p><p><b>Email:</b> ' + esc(email) + '</p><p><b>Telefono:</b> ' + esc(telefono || '-') + '</p><p><b>Codice:</b> ' + esc(codice) + '</p>' +
+        '<p><b>Consenso privacy (obbligatorio):</b> ' + (privacyStato ? 'SÌ' : 'NO') + '</p>' +
+        '<p><b>Liberatoria foto/video (facoltativa):</b> ' + (liberatoriaStato ? 'SÌ' : 'NO') + '</p>' +
+        '<p><b>Marketing (facoltativo):</b> ' + (marketingStato ? 'SÌ' : 'NO') + '</p>' +
+        '<p><b>Inviato il:</b> ' + esc(inviatoIl) + '</p>',
+        'Nome: ' + nome + '\nEmail: ' + email + '\nTelefono: ' + (telefono || '-') + '\nCodice: ' + codice +
+        '\nConsenso privacy: ' + (privacyStato ? 'SI' : 'NO') +
+        '\nLiberatoria foto/video: ' + (liberatoriaStato ? 'SI' : 'NO') +
+        '\nMarketing: ' + (marketingStato ? 'SI' : 'NO') +
+        '\nInviato il: ' + inviatoIl);
     } catch (e) {}
   }
 
